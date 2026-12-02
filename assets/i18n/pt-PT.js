@@ -9,9 +9,6 @@ i18n.adicionar('pt-PT', {
   "Aumentamos o faturamento da sua empresa com o nosso método #SuperEstruturasCNX. Assessoria consultiva de marketing e tecnologia em Petrolina-PE.": "Aumentamos a faturação da sua empresa com o nosso método #SuperEstruturasCNX. Assessoria consultiva de marketing e tecnologia em Petrolina-PE (Brasil).",
   "Conexão Assessoria · método #SuperEstruturasCNX": "Conexão Assessoria · método #SuperEstruturasCNX",
   "Conexão Marketing e Tecnologia — início": "Conexão Marketing e Tecnologia — início",
-  "Principal": "Principal",
-  "Clientes": "Clientes",
-  "Método": "Método",
   "Planos": "Planos",
   "Tecnologia": "Tecnologia",
   "Quem somos": "Quem somos",
@@ -19,8 +16,6 @@ i18n.adicionar('pt-PT', {
   "Dúvidas": "Dúvidas",
   "Fale conosco": "Fale connosco",
   "Olá! Vim pelo site e quero falar com a Conexão.": "Olá! Vim pelo site e quero falar com a Conexão.",
-  "Abrir menu": "Abrir menu",
-  "Fechar menu": "Fechar menu",
   "Idioma: {{idioma}}": "Idioma: {{idioma}}",
   /* Aviso de idioma: aparece no idioma sugerido, então cada tradução fala do próprio idioma */
   "Este site também tem uma versão em português do Brasil.": "Este site também tem uma versão em português de Portugal.",
@@ -39,7 +34,7 @@ i18n.adicionar('pt-PT', {
   "Informe a empresa.": "Indique a empresa.",
   "Quero aumentar meu faturamento": "Quero aumentar a minha faturação",
   "Pronto! Se o WhatsApp não abriu, <a>toque aqui para enviar</a>.": "Pronto! Se o WhatsApp não abriu, <a>toque aqui para enviar</a>.",
-  "Olá! Quero aumentar o faturamento da minha empresa com o método #SuperEstruturasCNX.\n\n*Nome:* {{nome}}\n*WhatsApp:* {{whats}}\n*Empresa:* {{empresa}}\n\n(Enviado pelo site da Conexão)": "Olá! Quero aumentar a faturação da minha empresa com o método #SuperEstruturasCNX.\n\n*Nome:* {{nome}}\n*WhatsApp:* {{whats}}\n*Empresa:* {{empresa}}\n\n(Enviado pelo site da Conexão)",
+  "Olá! Quero aumentar o faturamento da minha empresa com o método #SuperEstruturasCNX.\n\n*Nome:* {{nome}}\n*WhatsApp:* {{whats}}\n*Empresa:* {{empresa}}\n*Faturamento mensal:* {{faturamento}}\n*Cidade:* {{cidade}}\n\n(Enviado pelo site da Conexão)": "Olá! Quero aumentar a faturação da minha empresa com o método #SuperEstruturasCNX.\n\n*Nome:* {{nome}}\n*WhatsApp:* {{whats}}\n*Empresa:* {{empresa}}\n*Faturação mensal:* {{faturamento}}\n*Cidade:* {{cidade}}\n\n(Enviado pelo site da Conexão)",
 
   /* Números */
   "Números da Conexão": "A Conexão em números",
@@ -71,30 +66,9 @@ i18n.adicionar('pt-PT', {
   "Transportadora": "Transportadora",
 
   /* Teste rápido */
-  "Teste rápido": "Teste rápido",
-  "O que está <span class=\"hl\">travando</span> a sua empresa?": "O que está a <span class=\"hl\">travar</span> a sua empresa?",
-  "Toque no que acontece aí.": "Toque no que se passa na sua empresa.",
-  "Concorremos só por preço": "Concorremos só pelo preço",
-  "Anúncios não viram clientes": "Os anúncios não se convertem em clientes",
-  "Leads se perdem no caminho": "Os leads perdem-se pelo caminho",
-  "A loja online não vende": "A loja online não vende",
-  "Não sei de onde vem cada venda": "Não sei de onde vem cada venda",
-  "Tudo depende do dono": "Tudo depende do dono",
-  "Cada sinal aponta para uma das 5 estruturas do método.": "Cada sinal aponta para uma das 5 estruturas do método.",
-  "<strong>{{n}} sinal.</strong> Estruturas a olhar primeiro: <strong>{{lista}}</strong>.": "<strong>{{n}} sinal.</strong> Estruturas a analisar primeiro: <strong>{{lista}}</strong>.",
-  "<strong>{{n}} sinais.</strong> Estruturas a olhar primeiro: <strong>{{lista}}</strong>.": "<strong>{{n}} sinais.</strong> Estruturas a analisar primeiro: <strong>{{lista}}</strong>.",
-  "Quero um diagnóstico": "Quero um diagnóstico",
-  "Olá! Fiz o teste rápido no site e quero um diagnóstico.": "Olá! Fiz o teste rápido no site e quero um diagnóstico.",
 
   /* Método */
-  "Mecanismo proprietário": "Mecanismo próprio",
-  "Método <span class=\"hl\">Super Estrutura Conexão</span>.": "Método <span class=\"hl\">Super Estrutura Conexão</span>.",
-  "Cinco estruturas que funcionam como um só ecossistema. Diagnosticamos qual delas trava seu crescimento e conectamos as outras na ordem certa.": "Cinco estruturas que funcionam como um só ecossistema. Diagnosticamos qual delas está a travar o seu crescimento e ligamos as outras pela ordem certa.",
-  "Descobrir minha estrutura prioritária no WhatsApp": "Descobrir a minha estrutura prioritária no WhatsApp",
-  "Olá! Quero saber qual estrutura do método Super Estrutura Conexão minha empresa precisa primeiro.": "Olá! Quero saber de que estrutura do método Super Estrutura Conexão a minha empresa precisa primeiro.",
-  "Estrutura 0{{n}} de 05": "Estrutura 0{{n}} de 05",
   "Ver o plano": "Ver o plano",
-  "Perguntar à AlicIA": "Perguntar à AlicIA",
 
   /* As 5 estruturas */
   "Estruturação de Branding": "Estruturação de Branding",
@@ -249,23 +223,20 @@ i18n.adicionar('pt-PT', {
   "Pode ser uma empresa que já investe em marketing, mas sente dificuldade em converter; que possui equipe comercial, mas ainda depende muito de improviso; que cresceu, mas sua marca não acompanha esse crescimento; ou que percebe que diferentes áreas do negócio não estão funcionando de forma conectada.": "Pode ser uma empresa que já investe em marketing, mas tem dificuldade em converter; que tem equipa comercial, mas ainda depende muito do improviso; que cresceu, mas cuja marca não acompanha esse crescimento; ou que percebe que diferentes áreas do negócio não estão a funcionar de forma ligada.",
   "A assessoria faz mais sentido quando existe disposição para olhar o negócio além de uma ação pontual e estruturar o que precisa sustentar os próximos passos.": "A assessoria faz mais sentido quando existe disponibilidade para olhar para o negócio além de uma ação pontual e estruturar o que tem de sustentar os próximos passos.",
   "Ficou alguma dúvida?": "Ficou com alguma dúvida?",
-  "Pergunte à AlicIA": "Pergunte à AlicIA",
   "ou fale no WhatsApp": "ou fale no WhatsApp",
   "Olá! Tenho uma dúvida sobre a Conexão.": "Olá! Tenho uma dúvida sobre a Conexão.",
 
   /* Contacto */
   "Vamos conversar": "Vamos conversar",
   "Qual é o <span class=\"hl\">próximo passo</span> da sua empresa?": "Qual é o <span class=\"hl\">próximo passo</span> da sua empresa?",
-  "Olá! Quero um diagnóstico da minha empresa.": "Olá! Quero um diagnóstico da minha empresa.",
   "Galeria Manhattan, salas 07 e 12 · Petrolina-PE": "Galeria Manhattan, salas 07 e 12 · Petrolina-PE",
-  "Ou deixe seus dados": "Ou deixe os seus dados",
   "WhatsApp": "WhatsApp",
   "Estrutura de interesse": "Estrutura de interesse",
   "Selecione": "Selecione",
   "Ainda não sei": "Ainda não sei",
   "Escolha uma opção.": "Escolha uma opção.",
   "Enviar pelo WhatsApp": "Enviar pelo WhatsApp",
-  "Olá! Quero um diagnóstico da minha empresa.\n\n*Nome:* {{nome}}\n*WhatsApp:* {{whats}}\n*Empresa:* {{empresa}}\n*Estrutura de interesse:* {{estrutura}}\n\n(Enviado pelo site da Conexão)": "Olá! Quero um diagnóstico da minha empresa.\n\n*Nome:* {{nome}}\n*WhatsApp:* {{whats}}\n*Empresa:* {{empresa}}\n*Estrutura de interesse:* {{estrutura}}\n\n(Enviado pelo site da Conexão)",
+  "Olá! Quero um diagnóstico da minha empresa.\n\n*Nome:* {{nome}}\n*WhatsApp:* {{whats}}\n*Empresa:* {{empresa}}\n*Faturamento mensal:* {{faturamento}}\n*Cidade:* {{cidade}}\n*Estrutura de interesse:* {{estrutura}}\n\n(Enviado pelo site da Conexão)": "Olá! Quero um diagnóstico da minha empresa.\n\n*Nome:* {{nome}}\n*WhatsApp:* {{whats}}\n*Empresa:* {{empresa}}\n*Faturação mensal:* {{faturamento}}\n*Cidade:* {{cidade}}\n*Estrutura de interesse:* {{estrutura}}\n\n(Enviado pelo site da Conexão)",
   "Quase lá!": "Quase lá!",
   "Abrimos o WhatsApp com seus dados preenchidos. É só tocar em enviar.": "Abrimos o WhatsApp com os seus dados preenchidos. Só tem de tocar em enviar.",
   "Abrir o WhatsApp": "Abrir o WhatsApp",
@@ -281,7 +252,6 @@ i18n.adicionar('pt-PT', {
   "Petrolina-PE · Brasil · Portugal · EUA": "Petrolina-PE · Brasil · Portugal · EUA",
 
   /* AlicIA */
-  "Fale com a AlicIA": "Fale com a AlicIA",
   "Conversa com a AlicIA, assistente da Conexão": "Conversa com a AlicIA, assistente da Conexão",
   "Assistente da Conexão · responde na hora": "Assistente da Conexão · responde na hora",
   "Nova conversa": "Nova conversa",
@@ -371,19 +341,22 @@ i18n.adicionar('pt-PT', {
   "Esta página não existe ou mudou de endereço.": "Esta página não existe ou mudou de endereço.",
   "Voltar ao site": "Voltar ao site",
 
-  /* Redes sociais */
-  "Comunidade e conteúdo": "Comunidade e conteúdo",
-  "Fique por dentro de tudo o que <span class=\"hl\">acontece por aqui</span>.": "Fique a par de tudo o que <span class=\"hl\">acontece por cá</span>.",
-  "Siga a Conexão nas redes para receber dicas de marketing e vendas, novidades e os bastidores do nosso dia a dia.": "Siga a Conexão nas redes sociais para receber dicas de marketing e vendas, novidades e os bastidores do nosso dia a dia.",
-  "Seguir a Conexão no Instagram (abre em nova aba)": "Seguir a Conexão no Instagram (abre num novo separador)",
-  "Seguir a Conexão no LinkedIn (abre em nova aba)": "Seguir a Conexão no LinkedIn (abre num novo separador)",
-  "Seguir a Conexão no YouTube (abre em nova aba)": "Seguir a Conexão no YouTube (abre num novo separador)",
-  "Seguir a Conexão no TikTok (abre em nova aba)": "Seguir a Conexão no TikTok (abre num novo separador)",
-  "Seguir a Conexão no Facebook (abre em nova aba)": "Seguir a Conexão no Facebook (abre num novo separador)",
-  "Bastidores, dicas rápidas e resultados de clientes no dia a dia.": "Bastidores, dicas rápidas e resultados de clientes no dia a dia.",
-  "Gestão, mercado e o crescimento das empresas que atendemos.": "Gestão, mercado e o crescimento das empresas que acompanhamos.",
-  "Aulas, cases completos e o método Super Estrutura Conexão explicado.": "Aulas, casos completos e o método Super Estrutura Conexão explicado.",
-  "Dicas curtas de marketing e vendas para aplicar no mesmo dia.": "Dicas curtas de marketing e vendas para aplicar no próprio dia.",
-  "Novidades da Conexão, eventos e conteúdos para a nossa comunidade.": "Novidades da Conexão, eventos e conteúdos para a nossa comunidade.",
-  "Seguir perfil": "Seguir perfil"
+  /* Estrutura da landing page: faturamento, cidade, CTA do diagnóstico, FAQ e página /diagnostico */
+  "Faturamento mensal": "Faturação mensal",
+  "Até R$ 20 mil": "Até R$ 20 mil",
+  "R$ 20 mil a R$ 50 mil": "R$ 20 mil a R$ 50 mil",
+  "R$ 50 mil a R$ 100 mil": "R$ 50 mil a R$ 100 mil",
+  "R$ 100 mil a R$ 500 mil": "R$ 100 mil a R$ 500 mil",
+  "Acima de R$ 500 mil": "Acima de R$ 500 mil",
+  "Cidade": "Cidade",
+  "Outra": "Outra",
+  "Quero meu diagnóstico": "Quero o meu diagnóstico",
+  "A Conexão atende empresas de Juazeiro e de outras cidades?": "A Conexão atende empresas de Juazeiro e de outras cidades?",
+  "Sim. Nossa sede fica na Galeria Manhattan, salas 07 e 12, em Petrolina-PE, com atendimento presencial com hora marcada.": "Sim. A nossa sede fica na Galeria Manhattan, salas 07 e 12, em Petrolina-PE (Brasil), com atendimento presencial com marcação.",
+  "Para Juazeiro e outras cidades, o atendimento também acontece online, para todo o Brasil, Portugal e Estados Unidos.": "Para Juazeiro e outras cidades, o atendimento também é feito online, para todo o Brasil, Portugal e Estados Unidos.",
+  "O que acontece depois que eu preencho o formulário?": "O que acontece depois de preencher o formulário?",
+  "Seus dados chegam pelo WhatsApp da Conexão, e a nossa equipe retorna para marcar uma conversa.": "Os seus dados chegam pelo WhatsApp da Conexão, e a nossa equipa responde para marcar uma conversa.",
+  "O primeiro passo é entender o seu negócio e o seu momento. A partir disso, diagnosticamos qual estrutura trava o crescimento da sua empresa.": "O primeiro passo é perceber o seu negócio e o seu momento. A partir daí, diagnosticamos que estrutura trava o crescimento da sua empresa.",
+  "Diagnóstico da sua empresa · Conexão": "Diagnóstico da sua empresa · Conexão",
+  "Preencha seus dados": "Preencha os seus dados"
 });

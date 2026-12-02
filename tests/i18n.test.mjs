@@ -17,7 +17,7 @@ import { parse } from 'parse5';
 import { RAIZ, PASTA_I18N, RUNTIME, HREFLANG, ler, limpa, attr, ehElemento, trechos, chaveDoTrecho, temMarcaDentro, andar, nomeChamada, lerConfig, lerTraducoes } from '../tools/i18n-comum.mjs';
 import { gerar } from '../tools/gerar-idiomas.mjs';
 
-const PAGINAS_FONTE = ['index.html', '404.html'];
+const PAGINAS_FONTE = ['index.html', '404.html', 'diagnostico.html'];
 const FUNCOES = new Set(['t', 'tx', 'i18n.t', 'i18n.tx']);
 // Marcas e nomes próprios: se aparecem no original, precisam continuar na tradução.
 const MARCAS = [

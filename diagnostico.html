@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="pt-BR" data-i18n-auto>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script src="assets/i18n/i18n.js?v=20261030"></script>
+<title data-i18n>Diagnóstico da sua empresa · Conexão</title>
+<link rel="icon" type="image/png" sizes="64x64" href="assets/icons/favicon-64.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icons/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<meta name="theme-color" content="#0E0B14">
+<meta name="robots" content="noindex">
+<meta name="format-detection" content="telephone=no">
+<!-- Página só com o formulário: destino dos botões "Quero meu diagnóstico" do site (estrutura da landing page).
+     O CSS segue o do index.html (se mudar lá, mude aqui). O formulário veio da antiga seção de contato do index.html,
+     que saiu da página; agora ele existe só aqui. -->
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1901651080801075');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap">
+<style>
+:root{
+  --purple:#5200E0; --purple-soft:#A47BFF; --purple-tint:#EEE9F7;
+  --ink:#0E0B14; --ink-2:#17121F; --paper:#E7E1D5; --white:#FFFFFF; --mist:#F6F4F9;
+  --line:#DCD6E8; --line-dark:rgba(255,255,255,.12); --muted:#45404F; --muted-2:#5E5870;
+  --on-ink:#E9E5F5; --on-ink-muted:#CFC9DF; --on-ink-faint:#B9B2CC; --ok:#0F7A4A; --err:#C2272D; --wa:#1E9E54;
+  --f-display:'Plus Jakarta Sans','Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --f-body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --f-mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--ink)}
+h1,h2,h3,h4{font-family:var(--f-display);margin:0;text-wrap:balance}
+p{margin:0}
+img{max-width:100%}
+:focus-visible{outline:2px solid var(--purple-soft);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+@media (min-width:720px){.wrap{padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}}
+.mono{font-family:var(--f-mono);letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+.sec{padding-block:clamp(40px,5vw,60px);position:relative;overflow:hidden}
+.bp-ink{background-color:var(--ink);color:var(--white);background-image:linear-gradient(rgba(164,123,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(164,123,255,.08) 1px,transparent 1px);background-size:56px 56px;background-position:-1px -1px}
+.eyebrow{color:var(--purple)}
+.bp-ink .eyebrow{color:var(--purple-soft)}
+.h2{font-size:clamp(30px,4.4vw,56px);line-height:1.08;letter-spacing:-.03em;font-weight:800}
+.hl{color:var(--purple)}
+.bp-ink .hl{color:var(--purple-soft)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(14,11,20,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line-dark)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:flex;align-items:baseline;gap:10px;text-decoration:none;color:var(--white)}
+.brand-logo{height:40px;width:auto;display:block;transition:transform .4s var(--ease),filter .4s}
+.brand:hover .brand-logo{transform:translateY(-2px);filter:drop-shadow(0 0 10px rgba(164,123,255,.6))}
+@media (max-width:600px){.brand-logo{height:34px}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:14px 24px;border-radius:10px;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;border:0;font-family:var(--f-body);position:relative;overflow:hidden;transition:transform .3s var(--ease),box-shadow .3s var(--ease),background-color .25s,color .25s;will-change:transform}
+.btn svg{transition:transform .3s var(--ease);flex:0 0 auto}
+.btn:hover .arr{transform:translateX(4px)}
+.btn-primary{background:var(--purple);color:var(--white)}
+.btn-primary::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.3) 50%,transparent 70%);transform:translateX(-120%);animation:shine 4.5s var(--ease) infinite}
+@keyframes shine{0%,70%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+.btn-primary:hover{box-shadow:0 14px 30px -12px rgba(82,0,224,.75);color:var(--white)}
+.btn-line{color:var(--ink);background:transparent;box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--white)}
+.btn-sm{min-height:44px;padding:10px 18px;font-size:14px;border-radius:8px}
+.sub{font-size:clamp(17px,1.6vw,21px);line-height:1.55;color:var(--on-ink-muted);max-width:44ch;animation:fadeIn 1s var(--ease) 1s both}
+.sub strong{color:var(--white)}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@property --ang{syntax:'<angle>';initial-value:0deg;inherits:false}
+@keyframes spinb{to{--ang:360deg}}
+@keyframes pop{from{transform:scale(.92);opacity:0}to{transform:none;opacity:1}}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@keyframes dash{to{stroke-dashoffset:0}}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;position:relative;z-index:1}
+@media (max-width:900px){.contact{grid-template-columns:minmax(0,1fr)}}
+.contact-copy{display:flex;flex-direction:column;gap:22px}
+.contact-info{display:flex;flex-direction:column;gap:12px;padding-top:16px;border-top:1px solid var(--line-dark);font-size:15px;color:var(--on-ink)}
+.contact-info span{display:flex;gap:12px;align-items:center}
+.form-card{background:var(--white);color:var(--ink);border-radius:12px;padding:clamp(24px,4vw,36px);display:flex;flex-direction:column;gap:16px;box-shadow:0 40px 80px -40px rgba(0,0,0,.8);position:relative}
+.form-card::before{content:"";position:absolute;inset:-2px;border-radius:14px;padding:2px;background:conic-gradient(from var(--ang,0deg),var(--purple),transparent 30%,transparent 70%,var(--purple-soft));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spinb 6s linear infinite;pointer-events:none}
+.form-card h3{font-size:23px;font-weight:800}
+form{display:flex;flex-direction:column;gap:12px}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
+.field{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#2B2733}
+.field input,.field select{min-height:48px;border:1.5px solid var(--line);border-radius:8px;padding:12px 14px;font-size:16px;font-family:var(--f-body);background:var(--white);color:var(--ink);transition:border-color .25s,box-shadow .25s,transform .25s var(--ease)}
+.field input:focus,.field select:focus{outline:none;border-color:var(--purple);box-shadow:0 0 0 4px rgba(82,0,224,.15);transform:translateY(-1px)}
+.field.ok input,.field.ok select{border-color:var(--ok)}
+.field.err input,.field.err select{border-color:var(--err);animation:shake .4s}
+.field .msg{font-size:12.5px;font-weight:500;color:var(--err)}
+.sent{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:28px 8px}
+.sent .tick{width:64px;height:64px;border-radius:50%;background:var(--purple);display:flex;align-items:center;justify-content:center;animation:pop .6s var(--ease)}
+.sent .tick path{stroke-dasharray:30;stroke-dashoffset:30;animation:dash .6s var(--ease) .3s forwards}
+.sent h4{font-size:22px}
+.sent p{color:var(--muted);font-size:15px}
+@keyframes ctaPulse{0%{box-shadow:0 0 0 0 rgba(82,0,224,.55)}70%{box-shadow:0 0 0 12px rgba(82,0,224,0)}100%{box-shadow:0 0 0 0 rgba(82,0,224,0)}}
+.btn-primary.pulse,.cta-top{animation:ctaPulse 2.4s ease-out infinite}
+[hidden]{display:none!important}
+@media (max-width:720px){
+  .sec{padding-block:40px}
+  .contact{gap:32px}
+}
+@media (prefers-reduced-motion:reduce){
+  .btn-primary.pulse,.cta-top{animation:none!important;box-shadow:none}
+}
+.diag{min-height:calc(100vh - 69px);min-height:calc(100dvh - 69px);display:flex;align-items:center}
+</style>
+
+<!-- Meta Pixel Code (para quem navega sem JavaScript) -->
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1901651080801075&ev=PageView&noscript=1"
+/></noscript>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" data-i18n-attr="aria-label" aria-label="Conexão Marketing e Tecnologia — início"><img class="brand-logo" src="assets/img/conexao-logo-branca.png" alt="Conexão"></a>
+  </div>
+</header>
+
+<main>
+<section class="sec bp-ink diag">
+  <div class="wrap contact">
+    <div class="contact-copy">
+      <span class="mono eyebrow" data-i18n>Vamos conversar</span>
+      <h1 class="h2" data-i18n>Qual é o <span class="hl">próximo passo</span> da sua empresa?</h1>
+      <p class="sub" data-i18n>A Conexão é um ecossistema de marketing e tecnologia que estrutura empresas para vender mais, com diagnóstico, estratégia e execução.</p>
+      <div class="contact-info">
+        <span data-i18n><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A47BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Galeria Manhattan, salas 07 e 12 · Petrolina-PE</span>
+        <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A47BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.7A8.4 8.4 0 1 1 21 11.5z"/></svg><span id="waText">+55 87 98857-8910</span></span>
+      </div>
+    </div>
+    <div class="form-card">
+      <div id="formWrap">
+        <h3 data-i18n>Preencha seus dados</h3>
+        <form id="leadForm" novalidate style="margin-top:14px">
+          <div class="row2">
+            <label class="field" for="f-nome" data-i18n>Nome<input id="f-nome" type="text" data-i18n-attr="placeholder" placeholder="Seu nome" autocomplete="name" required><span class="msg" hidden data-i18n>Informe seu nome.</span></label>
+            <label class="field" for="f-whats" data-i18n>WhatsApp<input id="f-whats" type="tel" data-i18n-attr="placeholder" placeholder="(87) 00000-0000" autocomplete="tel" required><span class="msg" hidden data-i18n>Use DDD + número.</span></label>
+          </div>
+          <label class="field" for="f-empresa" data-i18n>Empresa<input id="f-empresa" type="text" data-i18n-attr="placeholder" placeholder="Nome da empresa" autocomplete="organization" required><span class="msg" hidden data-i18n>Informe a empresa.</span></label>
+          <div class="row2">
+            <label class="field" for="f-fat" data-i18n>Faturamento mensal<select id="f-fat" required><option value="" data-i18n>Selecione</option><option data-i18n>Até R$ 20 mil</option><option data-i18n>R$ 20 mil a R$ 50 mil</option><option data-i18n>R$ 50 mil a R$ 100 mil</option><option data-i18n>R$ 100 mil a R$ 500 mil</option><option data-i18n>Acima de R$ 500 mil</option></select><span class="msg" hidden data-i18n>Escolha uma opção.</span></label>
+            <label class="field" for="f-cidade" data-i18n>Cidade<select id="f-cidade" required><option value="" data-i18n>Selecione</option><option>Petrolina</option><option>Juazeiro</option><option data-i18n>Outra</option></select><span class="msg" hidden data-i18n>Escolha uma opção.</span></label>
+          </div>
+          <label class="field" for="f-est" data-i18n>Estrutura de interesse<select id="f-est" required><option value="" data-i18n>Selecione</option><option data-i18n>Branding</option><option data-i18n>Conversão</option><option data-i18n>Comercial</option><option data-i18n>E-commerce</option><option data-i18n>Tecnologia</option><option data-i18n>Ainda não sei</option></select><span class="msg" hidden data-i18n>Escolha uma opção.</span></label>
+          <button class="btn btn-primary pulse" type="submit" id="submitBtn" data-i18n>Enviar pelo WhatsApp <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </form>
+      </div>
+      <div class="sent" id="sent" hidden>
+        <div class="tick"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></div>
+        <h4 data-i18n>Quase lá!</h4>
+        <p id="sentTxt" data-i18n>Abrimos o WhatsApp com seus dados preenchidos. É só tocar em enviar.</p>
+        <a class="btn btn-primary btn-sm" id="sentWa" href="#" target="_blank" rel="noopener" data-i18n>Abrir o WhatsApp</a>
+        <button class="btn btn-line btn-sm" type="button" id="resetForm" data-i18n>Preencher de novo</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<script>
+var WHATSAPP = '5587988578910';
+i18n.pronto(function(){
+  var t = i18n.t;
+  function lead(origem){ if (window.fbq) fbq('track', 'Lead', { content_name: origem }); }
+  var form = document.getElementById('leadForm'), formWrap = document.getElementById('formWrap'), sent = document.getElementById('sent'), sb = document.getElementById('submitBtn');
+  function check(el){
+    var f = el.closest('.field'), m = f.querySelector('.msg'), v = el.value.trim();
+    var ok = el.type === 'tel' ? v.replace(/\D/g,'').length >= 10 : v.length > 0;
+    f.classList.remove('err'); void f.offsetWidth;
+    f.classList.toggle('ok', ok); f.classList.toggle('err', !ok); if (m) m.hidden = ok; return ok;
+  }
+  form.querySelectorAll('input,select').forEach(function(el){
+    el.addEventListener('blur', function(){ if (el.value) check(el); });
+    el.addEventListener('input', function(){ if (el.closest('.field').classList.contains('err')) check(el); });
+  });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var all = true; form.querySelectorAll('[required]').forEach(function(el){ if (!check(el)) all = false; });
+    if (!all) { var first = form.querySelector('.err input,.err select'); if (first) first.focus(); return; }
+    lead('Formulário - diagnostico');
+    var v = function(id){ return document.getElementById(id).value.trim(); };
+    var msg = t('Olá! Quero um diagnóstico da minha empresa.\n\n*Nome:* {{nome}}\n*WhatsApp:* {{whats}}\n*Empresa:* {{empresa}}\n*Faturamento mensal:* {{faturamento}}\n*Cidade:* {{cidade}}\n*Estrutura de interesse:* {{estrutura}}\n\n(Enviado pelo site da Conexão)',
+      { nome: v('f-nome'), whats: v('f-whats'), empresa: v('f-empresa'), faturamento: v('f-fat'), cidade: v('f-cidade'), estrutura: v('f-est') });
+    var url = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg);
+    document.getElementById('sentWa').href = url;
+    try { window.open(url, '_blank', 'noopener'); } catch (err) {}
+    formWrap.hidden = true; sent.hidden = false;
+  });
+  document.getElementById('resetForm').addEventListener('click', function(){ form.reset(); form.querySelectorAll('.field').forEach(function(f){ f.classList.remove('ok','err'); }); sent.hidden = true; formWrap.hidden = false; });
+});
+</script>
+</html>

@@ -56,7 +56,7 @@ fbq('track', 'PageView');
   --purple:#5200E0; --purple-soft:#A47BFF; --purple-tint:#EEE9F7;
   --ink:#0E0B14; --ink-2:#17121F; --paper:#E7E1D5; --white:#FFFFFF; --mist:#F6F4F9;
   --line:#DCD6E8; --line-dark:rgba(255,255,255,.12); --muted:#45404F; --muted-2:#5E5870;
-  --on-ink:#E9E5F5; --on-ink-muted:#CFC9DF; --on-ink-faint:#B9B2CC; --ok:#0F7A4A; --err:#C2272D; --wa:#1E9E54;
+  --on-ink:#E9E5F5; --on-ink-muted:#CFC9DF; --on-ink-faint:#B9B2CC; --ok:#0F7A4A; --err:#C2272D; --wa:#0E9F6E;
   --f-display:'Plus Jakarta Sans','Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
   --f-body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
   --f-mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
@@ -240,7 +240,7 @@ section[id]{scroll-margin-top:68px}
 .logo{flex:0 0 auto;height:92px;min-width:200px;padding:0 30px;border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:#8A8497;background:var(--white);transition:color .35s,border-color .35s,transform .35s var(--ease)}
 .logo:hover{color:var(--ink);border-color:var(--ink);transform:translateY(-3px)}
 .logo b{font-family:var(--f-display);font-size:24px;line-height:1;white-space:nowrap}
-.logo img{height:52px;width:auto;max-width:190px;object-fit:contain;opacity:.55;transition:opacity .35s,transform .35s var(--ease)}
+.logo img{height:52px;width:auto;max-width:190px;object-fit:contain;opacity:.55;filter:grayscale(1);transition:opacity .35s,transform .35s var(--ease)}
 .logo.nat img{height:62px;max-width:210px}
 .logo:hover img{opacity:1;transform:scale(1.04)}
 .logo small{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#7A7487}
@@ -489,7 +489,7 @@ form{display:flex;flex-direction:column;gap:12px}
 .sent .tick{width:64px;height:64px;border-radius:50%;background:var(--purple);display:flex;align-items:center;justify-content:center;animation:pop .6s var(--ease)}
 .sent .tick path{stroke-dasharray:30;stroke-dashoffset:30;animation:dash .6s var(--ease) .3s forwards}
 @keyframes dash{to{stroke-dashoffset:0}}
-.sent h4{font-size:22px}
+.sent h3,.sent h4{font-size:22px}
 .sent p{color:var(--muted);font-size:15px}
 #confetti{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 
@@ -545,13 +545,39 @@ form{display:flex;flex-direction:column;gap:12px}
   .rev-score .rev-stars svg{width:13px;height:13px}
 }
 /* ===== v27: hero centralizado + formulário, tagline 1 linha, pulso CTA, mobile compacto ===== */
-.hero .wrap{display:block}
-.hero-copy{align-items:center;text-align:center;max-width:920px;margin:0 auto}
+.hero .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px}
 .hero .tagline{white-space:nowrap;font-size:clamp(9px,2.45vw,12px);letter-spacing:clamp(.01em,.45vw,.08em);max-width:100%}
-.hero .h1{font-size:clamp(28px,4.6vw,62px);max-width:20ch;margin-inline:auto}
+.hero .h1{font-size:clamp(28px,4.4vw,58px);max-width:18ch}
 .h1 .tag{white-space:nowrap}
 .h1 .mark.tag::after{right:0}
-.hero .sub{max-width:52ch;margin-inline:auto}
+.hero .sub{max-width:46ch}
+.hero-form{animation:fadeIn 1s var(--ease) .5s both}
+/* a headline + formulário ocupam a primeira tela inteira (descontando o cabeçalho de 69px) */
+.hero{min-height:calc(100vh - 69px);min-height:calc(100svh - 69px);display:flex;align-items:center}
+.hero .wrap{width:100%}
+@media (min-width:901px){.hero .h1{font-size:clamp(40px,4.4vw,64px);max-width:none}}
+.form-card h2{font-size:23px;font-weight:800;letter-spacing:-.01em}
+.form-card .btn{width:100%}
+@media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:24px}}
+@media (max-width:720px){
+  .hero{padding-block:20px 32px}
+  .hero-copy{gap:12px}
+  .hero .h1{font-size:clamp(26px,7.4vw,34px)}
+  .hero .sub{font-size:16px}
+  .hero-form{padding:20px 16px}
+  .hero-form .field input,.hero-form .field select{padding-inline:10px}
+  .hero-form h2{font-size:20px}
+  .hero-form form{gap:10px;margin-top:10px!important}
+  .hero-form .row2.duo{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:10px}
+}
+/* 4 estruturas: 2 por linha */
+.plan{flex-basis:420px;max-width:560px}
+/* assinatura em Quem somos */
+.sign{font-family:var(--f-mono);letter-spacing:.08em;text-transform:uppercase;font-size:12px;color:#4600BF}
+/* rodapé mínimo: logo, CNPJ e política de privacidade */
+.foot-min{padding-block:32px}
+.foot-min .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;font-size:13px}
+.foot-min img{height:34px;width:auto;display:block}
 
 /* fundador na seção Quem somos */
 .founder{max-width:420px;margin:40px auto 0;position:relative;z-index:1}
@@ -567,7 +593,7 @@ form{display:flex;flex-direction:column;gap:12px}
 
 /* pulso sutil nos CTAs principais */
 @keyframes ctaPulse{0%{box-shadow:0 0 0 0 rgba(82,0,224,.55)}70%{box-shadow:0 0 0 12px rgba(82,0,224,0)}100%{box-shadow:0 0 0 0 rgba(82,0,224,0)}}
-@keyframes ctaPulseWa{0%{box-shadow:0 0 0 0 rgba(30,158,84,.55)}70%{box-shadow:0 0 0 12px rgba(30,158,84,0)}100%{box-shadow:0 0 0 0 rgba(30,158,84,0)}}
+@keyframes ctaPulseWa{0%{box-shadow:0 0 0 0 rgba(14,159,110,.55)}70%{box-shadow:0 0 0 12px rgba(14,159,110,0)}100%{box-shadow:0 0 0 0 rgba(14,159,110,0)}}
 @keyframes ctaBeat{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
 .btn-primary.pulse{animation:ctaPulse 2.4s ease-out infinite}
 .btn-primary.pulse.wa{animation-name:ctaPulseWa}
@@ -603,7 +629,7 @@ src="https://www.facebook.com/tr?id=1901651080801075&ev=PageView&noscript=1"
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#topo" data-i18n-attr="aria-label" aria-label="Conexão Marketing e Tecnologia — início"><img class="brand-logo" src="assets/img/conexao-logo-branca.png" alt="Conexão"></a>
+    <span class="brand"><img class="brand-logo" src="assets/img/conexao-logo-branca.png" alt="Conexão"></span>
     <div style="display:flex;gap:10px;align-items:center">
       <div class="lang" id="lang"></div>
     </div>
@@ -611,17 +637,39 @@ src="https://www.facebook.com/tr?id=1901651080801075&ev=PageView&noscript=1"
 </header>
 
 <main>
-<!-- 01 · HEADLINE + CTA PARA O FORMULÁRIO -->
+<!-- 01 · HEADLINE + FORMULÁRIO (no celular, o formulário fica logo abaixo da headline) -->
 <section id="topo" class="hero bp-ink">
   <canvas id="net" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="hero-copy">
       <span class="mono tagline" data-i18n>Assessoria consultiva · Petrolina-PE · BR · PT · EUA</span>
-      <h1 class="h1" data-i18n-attr="aria-label" data-i18n-words aria-label="Aumentamos o faturamento da sua empresa com o nosso método #SuperEstruturasCNX">
-        <span class="w" style="--i:0">Aumentamos</span> <span class="w" style="--i:1">o</span> <span class="w" style="--i:2">faturamento</span> <span class="w" style="--i:3">da</span> <span class="w" style="--i:4">sua</span> <span class="w" style="--i:5">empresa</span> <span class="w" style="--i:6">com</span> <span class="w" style="--i:7">o</span> <span class="w" style="--i:8">nosso</span> <span class="w" style="--i:9">método</span> <span class="w mark tag" style="--i:10">#SuperEstruturasCNX</span>
+      <h1 class="h1" data-i18n-attr="aria-label" data-i18n-words aria-label="Sua empresa cresceu. Agora sua estrutura precisa acompanhar.">
+        <span class="w" style="--i:0">Sua</span> <span class="w" style="--i:1">empresa</span> <span class="w" style="--i:2">cresceu.</span> <span class="w" style="--i:3">Agora</span> <span class="w" style="--i:4">sua</span> <span class="w" style="--i:5">estrutura</span> <span class="w" style="--i:6">precisa</span> <span class="w" style="--i:7">acompanhar.</span>
       </h1>
-      <p class="sub" data-i18n>A Conexão é um ecossistema de marketing e tecnologia que estrutura empresas para vender mais, com diagnóstico, estratégia e execução.</p>
-      <div class="hero-actions"><a class="btn btn-primary pulse wa magnet" style="background:var(--wa)" href="diagnostico.html" data-i18n>Quero aumentar meu faturamento <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <p class="sub" data-i18n>Integramos branding, conversão, comercial e tecnologia com o método Superestrutura Conexão.</p>
+    </div>
+    <div class="form-card hero-form">
+      <div id="formWrap">
+        <h2 data-i18n>Agende seu diagnóstico</h2>
+        <form id="leadForm" novalidate style="margin-top:14px">
+          <div class="row2 duo">
+            <label class="field" for="f-nome" data-i18n>Nome<input id="f-nome" type="text" data-i18n-attr="placeholder" placeholder="Seu nome" autocomplete="name" required><span class="msg" hidden data-i18n>Informe seu nome.</span></label>
+            <label class="field" for="f-whats" data-i18n>Telefone (WhatsApp)<input id="f-whats" type="tel" data-i18n-attr="placeholder" placeholder="(87) 00000-0000" autocomplete="tel" required><span class="msg" hidden data-i18n>Use DDD + número.</span></label>
+          </div>
+          <div class="row2">
+            <label class="field" for="f-fat" data-i18n>Faturamento mensal<select id="f-fat" required><option value="" data-i18n>Selecione</option><option data-i18n>Até R$ 50 mil</option><option data-i18n>R$ 50 mil a R$ 100 mil</option><option data-i18n>R$ 100 mil a R$ 150 mil</option><option data-i18n>Acima de R$ 150 mil</option></select><span class="msg" hidden data-i18n>Escolha uma opção.</span></label>
+            <label class="field" for="f-cidade" data-i18n>Cidade<input id="f-cidade" type="text" data-i18n-attr="placeholder" placeholder="Ex.: Petrolina-PE" autocomplete="address-level2" required><span class="msg" hidden data-i18n>Informe sua cidade.</span></label>
+          </div>
+          <button class="btn btn-primary pulse wa" style="background:var(--wa)" type="submit" id="submitBtn" data-i18n>Agendar meu diagnóstico <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </form>
+      </div>
+      <div class="sent" id="sent" hidden>
+        <div class="tick"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></div>
+        <h3 data-i18n>Quase lá!</h3>
+        <p data-i18n>Abrimos o WhatsApp com seus dados preenchidos. É só tocar em enviar.</p>
+        <a class="btn btn-primary btn-sm" id="sentWa" href="#" target="_blank" rel="noopener" data-i18n>Abrir o WhatsApp</a>
+        <button class="btn btn-line btn-sm" type="button" id="resetForm" data-i18n>Preencher de novo</button>
+      </div>
     </div>
   </div>
 </section>
@@ -631,7 +679,7 @@ src="https://www.facebook.com/tr?id=1901651080801075&ev=PageView&noscript=1"
   <div class="wrap">
     <div class="head center">
       <span class="mono eyebrow" data-scramble data-i18n>Marcas que confiam na Conexão</span>
-      <h2 class="h2 split" data-i18n>Mais de 15 nichos. <span class="hl">Centenas de empresas.</span></h2>
+      <h2 class="h2 split" data-i18n>Empresas que estruturam o crescimento <span class="hl">com a Conexão</span></h2>
     </div>
   </div>
   <div class="rows">
@@ -665,34 +713,16 @@ src="https://www.facebook.com/tr?id=1901651080801075&ev=PageView&noscript=1"
   </div>
 </section>
 
-<!-- 03 · MÉTODOS E SOLUÇÕES: as 5 estruturas -->
+<!-- 03 · MÉTODOS E SOLUÇÕES: as 4 estruturas do método (o botão é o único elemento clicável) -->
 <section id="planos" class="sec bp-white">
   <div class="wrap">
     <div class="head center">
-      <span class="mono eyebrow" data-scramble data-i18n>Nossos planos</span>
-      <h2 class="h2 split" data-i18n>Cinco estruturas. <span class="hl">Escolha por onde começar.</span></h2>
-      <p class="lead" data-reveal data-i18n>Cada plano é uma estrutura do método. Contrate uma ou conecte várias.</p>
+      <span class="mono eyebrow" data-scramble data-i18n>Métodos e soluções</span>
+      <h2 class="h2 split" data-i18n>Método <span class="hl">Superestrutura Conexão</span></h2>
+      <p class="lead" data-reveal data-i18n>Quatro estruturas conectadas para sua empresa crescer com controle.</p>
     </div>
     <div class="plans" id="plans"></div>
     <div class="sec-cta center" data-reveal><a class="btn btn-primary pulse wa magnet" style="background:var(--wa)" href="diagnostico.html" data-i18n>Quero meu diagnóstico <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-  </div>
-</section>
-
-<!-- 03 · MÉTODOS E SOLUÇÕES: como trabalhamos -->
-<section id="como" class="sec bp-white">
-  <div class="wrap">
-    <div class="head">
-      <span class="mono eyebrow" data-scramble data-i18n>Como trabalhamos</span>
-      <h2 class="h2 split" data-i18n>Diagnóstico <span class="hl">antes da solução</span>.</h2>
-    </div>
-    <ol class="steps" id="steps">
-      <li class="on"><span class="dot" aria-hidden="true">1</span><h3 data-i18n>Entender</h3><p data-i18n>Seu negócio e seu momento.</p></li>
-      <li class="on"><span class="dot" aria-hidden="true">2</span><h3 data-i18n>Diagnosticar</h3><p data-i18n>Qual estrutura trava o crescimento.</p></li>
-      <li class="on"><span class="dot" aria-hidden="true">3</span><h3 data-i18n>Planejar</h3><p data-i18n>Prioridades e indicadores.</p></li>
-      <li class="on"><span class="dot" aria-hidden="true">4</span><h3 data-i18n>Estruturar</h3><p data-i18n>Implantação com sua equipe.</p></li>
-      <li class="on"><span class="dot" aria-hidden="true">5</span><h3 data-i18n>Acompanhar</h3><p data-i18n>Medir e ajustar sempre.</p></li>
-    </ol>
-    <div class="sec-cta" data-reveal><a class="wa-inline" href="diagnostico.html" data-i18n>Começar pela etapa 1 <svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
 </section>
 
@@ -701,7 +731,9 @@ src="https://www.facebook.com/tr?id=1901651080801075&ev=PageView&noscript=1"
   <div class="wrap">
     <div class="head center">
       <span class="mono eyebrow" data-scramble data-i18n>Avaliações no Google</span>
-      <h2 class="h2 split" data-i18n>Quem trabalha com a Conexão <span class="hl">recomenda</span>.</h2>
+      <h2 class="h2 split" data-i18n>O que nossos <span class="hl">clientes dizem</span></h2>
+      <!-- TROCAR: o PDF pede a nota média E a quantidade de avaliações do Google. Quando tiver o total, acrescente-o no selo abaixo
+           (ex.: <small>… · 42 avaliações</small>) e a tradução em assets/i18n/*.js. Depoimentos em vídeo (com autorização) entram depois das avaliações. -->
       <div class="rev-score" role="img" data-reveal data-i18n-attr="aria-label" aria-label="Nota 5,0 de 5 no Google"><svg width="26" height="26" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><b data-i18n-num>5,0</b><span class="rev-stars" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B400" d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B400" d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B400" d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B400" d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B400" d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></span><small data-i18n>Nota no Google Maps</small></div>
     </div>
     <div class="marquee revs-mq" data-i18n-attr="aria-label" aria-label="Avaliações de clientes no Google">
@@ -730,23 +762,7 @@ src="https://www.facebook.com/tr?id=1901651080801075&ev=PageView&noscript=1"
         <figure class="rev" aria-hidden="true"><div class="rev-top"><span class="rev-stars" role="img" aria-label="5 de 5 estrelas" data-i18n-attr="aria-label"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B400" d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B400" d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B400" d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B400" d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B400" d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></span><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg></div><blockquote>Top demais.</blockquote><figcaption><span class="rev-av" aria-hidden="true">MC</span><span><b>Mateus Carneiro</b><small data-i18n>Avaliação no Google</small></span></figcaption></figure>
       </div>
     </div>
-    <div class="sec-cta center" data-reveal><a class="btn btn-primary pulse wa magnet" style="background:var(--wa)" href="diagnostico.html" data-i18n>Quero meu diagnóstico <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-  </div>
-</section>
-
-<!-- 04 · PROVA SOCIAL: números -->
-<section class="nums" data-i18n-attr="aria-label" aria-label="Números da Conexão">
-  <div class="wrap">
-    <div class="num-cell" data-reveal><span class="big"><em>+</em><span data-count="10">10</span></span><span class="lbl" data-i18n>anos de mercado</span></div>
-    <div class="num-cell" data-reveal style="--i:1"><span class="big"><em>+</em><span data-count="300">300</span></span><span class="lbl" data-i18n>clientes atendidos</span></div>
-    <div class="num-cell" data-reveal style="--i:2">
-      <span class="big"><em>+</em><span data-count="3">3</span></span><span class="lbl" data-i18n>países atendidos no mundo</span>
-      <div class="flags">
-        <span class="flag" data-i18n><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1E9E54"/><path d="M12 4.5 21 12l-9 7.5L3 12z" fill="#F6C945"/><circle cx="12" cy="12" r="4.2" fill="#1F3A93"/></svg>Brasil</span>
-        <span class="flag"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><clipPath id="cpt"><circle cx="12" cy="12" r="12"/></clipPath><g clip-path="url(#cpt)"><rect width="10" height="24" fill="#0B6E3A"/><rect x="10" width="14" height="24" fill="#D7262E"/><circle cx="10" cy="12" r="3.6" fill="#F6C945"/></g></svg>Portugal</span>
-        <span class="flag" data-i18n><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><clipPath id="cus"><circle cx="12" cy="12" r="12"/></clipPath><g clip-path="url(#cus)"><rect width="24" height="24" fill="#FFFFFF"/><rect y="0" width="24" height="2.7" fill="#C8102E"/><rect y="5.4" width="24" height="2.7" fill="#C8102E"/><rect y="10.8" width="24" height="2.7" fill="#C8102E"/><rect y="16.2" width="24" height="2.7" fill="#C8102E"/><rect y="21.6" width="24" height="2.7" fill="#C8102E"/><rect width="11" height="13.4" fill="#1F3A93"/></g></svg>Estados Unidos</span>
-      </div>
-    </div>
+    <div class="sec-cta center" data-reveal><a class="btn btn-primary pulse wa magnet" style="background:var(--wa)" href="diagnostico.html" data-i18n>Agendar meu diagnóstico <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
 </section>
 
@@ -754,8 +770,8 @@ src="https://www.facebook.com/tr?id=1901651080801075&ev=PageView&noscript=1"
 <section id="espaco" class="sec bp-white">
   <div class="wrap">
     <div class="head">
-      <span class="mono eyebrow" data-scramble data-i18n>Nosso espaço</span>
-      <h2 class="h2 split" data-i18n>Venha tomar <span class="hl">um café</span> com a gente.</h2>
+      <span class="mono eyebrow" data-scramble data-i18n>Localização</span>
+      <h2 class="h2 split" data-i18n>Onde <span class="hl">estamos</span></h2>
     </div>
     <div class="marquee gal-mq" data-i18n-attr="aria-label" aria-label="Fotos do espaço da Conexão">
       <div class="track gallery" id="gallery">
@@ -794,13 +810,13 @@ src="https://www.facebook.com/tr?id=1901651080801075&ev=PageView&noscript=1"
            Enquanto isso, o mapa busca pelo endereço. Se mudar o domínio do mapa, ajuste o frame-src da CSP no .htaccess e no nginx.conf. -->
       <div class="map embed"><iframe src="https://www.google.com/maps?q=Galeria+Manhattan,+Petrolina+-+PE&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-i18n-attr="title" title="Mapa da localização da Conexão na Galeria Manhattan, em Petrolina-PE"></iframe></div>
       <div class="map-info">
-        <span class="mono eyebrow" data-i18n>Localização</span>
+        <span class="mono eyebrow" data-i18n>Endereço</span>
         <h3 data-i18n>Galeria Manhattan, salas 07 e 12</h3>
         <!-- TROCAR: endereço completo (rua, número, bairro e CEP da Galeria Manhattan) e horário de atendimento.
              Quando tiver, coloque num <p data-i18n> aqui e acrescente a tradução em assets/i18n/*.js. -->
-        <p data-i18n>Petrolina-PE. Atendimento presencial com hora marcada e online para todo o Brasil, Portugal e Estados Unidos.</p>
+        <p data-i18n>Petrolina-PE. Atendimento presencial com hora marcada e online para Brasil, Portugal, Espanha e Estados Unidos.</p>
         <div class="acts">
-          <a class="btn btn-primary pulse wa magnet btn-sm" style="background:var(--wa)" href="diagnostico.html" data-i18n>Quero meu diagnóstico <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-primary pulse wa magnet" style="background:var(--wa)" href="diagnostico.html" data-i18n>Agendar meu diagnóstico <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
       </div>
     </div>
@@ -813,7 +829,7 @@ src="https://www.facebook.com/tr?id=1901651080801075&ev=PageView&noscript=1"
     <div class="story">
       <div class="head">
         <span class="mono eyebrow" data-scramble data-i18n>Quem somos</span>
-        <h2 class="h2 split" data-i18n>Começou em casa. Cresceu com <span class="hl">estrutura</span>.</h2>
+        <h2 class="h2 split" data-i18n>Mais do que marketing: <span class="hl">estrutura para crescer</span></h2>
         <p class="lead" data-reveal data-i18n>Marcos Leite começou criando marcas para pequenos negócios e eventos locais. O projeto virou assessoria, e hoje atende empresas no Brasil, em Portugal e nos Estados Unidos.</p>
       </div>
       <ol class="timeline" id="timeline">
@@ -838,6 +854,25 @@ src="https://www.facebook.com/tr?id=1901651080801075&ev=PageView&noscript=1"
       <div class="float-tag t2" aria-hidden="true" data-i18n><i></i>Comercial + CRM</div>
       <div class="float-tag t3" aria-hidden="true" data-i18n><i></i>Conversão</div>
     </div>
+    </div>
+    <div class="sec-cta center" data-reveal><p class="sign" data-i18n>Conexão = Estrutura · Tudo é Conexão</p><a class="btn btn-primary pulse wa magnet" style="background:var(--wa)" href="diagnostico.html" data-i18n>Agendar meu diagnóstico <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
+<!-- 06 · QUEM SOMOS: números de autoridade
+     TROCAR: o PDF pede confirmar os números antes de publicar e sugere incluir "estruturas implantadas" (não temos esse número). -->
+<section class="nums" data-i18n-attr="aria-label" aria-label="Números da Conexão">
+  <div class="wrap">
+    <div class="num-cell" data-reveal><span class="big"><em>+</em><span data-count="10">10</span></span><span class="lbl" data-i18n>anos de mercado</span></div>
+    <div class="num-cell" data-reveal style="--i:1"><span class="big"><em>+</em><span data-count="300">300</span></span><span class="lbl" data-i18n>clientes atendidos</span></div>
+    <div class="num-cell" data-reveal style="--i:2">
+      <span class="big"><em>+</em><span data-count="3">3</span></span><span class="lbl" data-i18n>países atendidos no mundo</span>
+      <div class="flags">
+        <span class="flag" data-i18n><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1E9E54"/><path d="M12 4.5 21 12l-9 7.5L3 12z" fill="#F6C945"/><circle cx="12" cy="12" r="4.2" fill="#1F3A93"/></svg>Brasil</span>
+        <span class="flag"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><clipPath id="cpt"><circle cx="12" cy="12" r="12"/></clipPath><g clip-path="url(#cpt)"><rect width="10" height="24" fill="#0B6E3A"/><rect x="10" width="14" height="24" fill="#D7262E"/><circle cx="10" cy="12" r="3.6" fill="#F6C945"/></g></svg>Portugal</span>
+        <span class="flag" data-i18n><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><clipPath id="cus"><circle cx="12" cy="12" r="12"/></clipPath><g clip-path="url(#cus)"><rect width="24" height="24" fill="#FFFFFF"/><rect y="0" width="24" height="2.7" fill="#C8102E"/><rect y="5.4" width="24" height="2.7" fill="#C8102E"/><rect y="10.8" width="24" height="2.7" fill="#C8102E"/><rect y="16.2" width="24" height="2.7" fill="#C8102E"/><rect y="21.6" width="24" height="2.7" fill="#C8102E"/><rect width="11" height="13.4" fill="#1F3A93"/></g></svg>Estados Unidos</span>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -847,36 +882,28 @@ src="https://www.facebook.com/tr?id=1901651080801075&ev=PageView&noscript=1"
     <div class="faq">
       <div class="head">
         <span class="mono eyebrow" data-scramble data-i18n>Dúvidas</span>
-        <h2 class="h2 split" data-i18n>Antes de conversarmos.</h2>
+        <h2 class="h2 split" data-i18n>Perguntas <span class="hl">frequentes</span></h2>
       </div>
       <div class="faq-list" id="faqList">
-        <div class="qa open"><button type="button" aria-expanded="true" aria-controls="a1" id="q1" data-i18n>O que significa a Conexão ser uma assessoria e não apenas uma agência?<span class="ico" aria-hidden="true"></span></button><div class="ans" id="a1" role="region" aria-labelledby="q1"><div><p data-i18n>A Conexão atua olhando o negócio de forma integrada. Antes de definir quais ações serão executadas, buscamos entender os gargalos, prioridades e o momento da empresa.</p><p data-i18n>A partir desse diagnóstico, a atuação pode envolver estruturação de branding, conversão, comercial, cultura, e-commerce, marketing e tecnologia. A ideia é não tratar cada área como uma demanda isolada, mas entender como elas se conectam dentro do crescimento da empresa.</p></div></div></div>
-        <div class="qa"><button type="button" aria-expanded="false" aria-controls="a2" id="q2" data-i18n>Preciso contratar todas as estruturações da Conexão?<span class="ico" aria-hidden="true"></span></button><div class="ans" id="a2" role="region" aria-labelledby="q2"><div><p data-i18n>Não. Cada empresa possui um momento e uma necessidade diferente.</p><p data-i18n>O primeiro passo é entender onde estão os principais gargalos do negócio. Algumas empresas podem precisar começar pela estruturação comercial, outras pela marca, conversão, cultura ou operação digital.</p><p data-i18n>A estruturação deve acompanhar a prioridade da empresa, e não obrigar o negócio a contratar soluções que não fazem sentido naquele momento.</p></div></div></div>
-        <div class="qa"><button type="button" aria-expanded="false" aria-controls="a3" id="q3" data-i18n>Como saber qual estruturação minha empresa precisa?<span class="ico" aria-hidden="true"></span></button><div class="ans" id="a3" role="region" aria-labelledby="q3"><div><p data-i18n>Isso parte de uma leitura do negócio.</p><p data-i18n>Analisamos pontos como posicionamento da marca, geração e conversão de demanda, processo comercial, atendimento, acompanhamento de oportunidades, equipe, cultura, operação digital e indicadores.</p><p data-i18n>O objetivo é identificar onde existe um desalinhamento entre o crescimento que a empresa busca e a estrutura que ela possui hoje.</p></div></div></div>
-        <div class="qa"><button type="button" aria-expanded="false" aria-controls="a4" id="q4" data-i18n>A Conexão também implementa tecnologia dentro das estruturações?<span class="ico" aria-hidden="true"></span></button><div class="ans" id="a4" role="region" aria-labelledby="q4"><div><p data-i18n>Sim. Tecnologia é uma das camadas da estruturação.</p><p data-i18n>Dependendo da necessidade da empresa, podemos trabalhar com CRM, automações, organização de funil, dados, indicadores e outras soluções que tornem os processos mais claros, acompanháveis e menos dependentes de controles manuais.</p><p data-i18n>A tecnologia entra para apoiar a operação e o processo, e não apenas como uma ferramenta isolada.</p></div></div></div>
-        <div class="qa"><button type="button" aria-expanded="false" aria-controls="a5" id="q5" data-i18n>Para que tipo de empresa a assessoria da Conexão faz sentido?<span class="ico" aria-hidden="true"></span></button><div class="ans" id="a5" role="region" aria-labelledby="q5"><div><p data-i18n>Principalmente para empresas que já possuem uma operação e querem crescer com mais organização, clareza e direção.</p><p data-i18n>Pode ser uma empresa que já investe em marketing, mas sente dificuldade em converter; que possui equipe comercial, mas ainda depende muito de improviso; que cresceu, mas sua marca não acompanha esse crescimento; ou que percebe que diferentes áreas do negócio não estão funcionando de forma conectada.</p><p data-i18n>A assessoria faz mais sentido quando existe disposição para olhar o negócio além de uma ação pontual e estruturar o que precisa sustentar os próximos passos.</p></div></div></div>
-        <div class="qa"><button type="button" aria-expanded="false" aria-controls="a6" id="q6" data-i18n>A Conexão atende empresas de Juazeiro e de outras cidades?<span class="ico" aria-hidden="true"></span></button><div class="ans" id="a6" role="region" aria-labelledby="q6"><div><p data-i18n>Sim. Nossa sede fica na Galeria Manhattan, salas 07 e 12, em Petrolina-PE, com atendimento presencial com hora marcada.</p><p data-i18n>Para Juazeiro e outras cidades, o atendimento também acontece online, para todo o Brasil, Portugal e Estados Unidos.</p></div></div></div>
-        <div class="qa"><button type="button" aria-expanded="false" aria-controls="a7" id="q7" data-i18n>O que acontece depois que eu preencho o formulário?<span class="ico" aria-hidden="true"></span></button><div class="ans" id="a7" role="region" aria-labelledby="q7"><div><p data-i18n>Seus dados chegam pelo WhatsApp da Conexão, e a nossa equipe retorna para marcar uma conversa.</p><p data-i18n>O primeiro passo é entender o seu negócio e o seu momento. A partir disso, diagnosticamos qual estrutura trava o crescimento da sua empresa.</p></div></div></div>
+        <div class="qa open"><button type="button" aria-expanded="true" aria-controls="a1" id="q1" data-i18n>O que é o diagnóstico e como ele funciona?<span class="ico" aria-hidden="true"></span></button><div class="ans" id="a1" role="region" aria-labelledby="q1"><div><p data-i18n>O primeiro passo é entender o seu negócio e o seu momento. A partir disso, diagnosticamos qual estrutura trava o crescimento da sua empresa.</p><p data-i18n>São cinco etapas: entender o seu negócio, diagnosticar o que trava o crescimento, planejar prioridades e indicadores, estruturar com a sua equipe e acompanhar, medindo e ajustando sempre.</p><p data-i18n>Depois que você preenche o formulário, seus dados chegam pelo WhatsApp da Conexão, e a nossa equipe retorna para marcar uma conversa.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false" aria-controls="a2" id="q2" data-i18n>Preciso contratar as 4 estruturas?<span class="ico" aria-hidden="true"></span></button><div class="ans" id="a2" role="region" aria-labelledby="q2"><div><p data-i18n>Não. Cada empresa possui um momento e uma necessidade diferente.</p><p data-i18n>O primeiro passo é entender onde estão os principais gargalos do negócio. Algumas empresas podem precisar começar pela estruturação comercial, outras pela marca, conversão, cultura ou operação digital.</p><p data-i18n>A estruturação deve acompanhar a prioridade da empresa, e não obrigar o negócio a contratar soluções que não fazem sentido naquele momento.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false" aria-controls="a3" id="q3" data-i18n>Vocês atendem empresas fora de Petrolina?<span class="ico" aria-hidden="true"></span></button><div class="ans" id="a3" role="region" aria-labelledby="q3"><div><p data-i18n>Sim. Nossa sede fica na Galeria Manhattan, salas 07 e 12, em Petrolina-PE, com atendimento presencial com hora marcada.</p><p data-i18n>Para Juazeiro e outras cidades, o atendimento também acontece online, para Brasil, Portugal, Espanha e Estados Unidos.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false" aria-controls="a4" id="q4" data-i18n>A Conexão é uma agência de marketing?<span class="ico" aria-hidden="true"></span></button><div class="ans" id="a4" role="region" aria-labelledby="q4"><div><p data-i18n>Não. A Conexão estrutura o negócio.</p><p data-i18n>A Conexão atua olhando o negócio de forma integrada. Antes de definir quais ações serão executadas, buscamos entender os gargalos, prioridades e o momento da empresa.</p><p data-i18n>A partir desse diagnóstico, a atuação pode envolver branding, conversão, comercial e tecnologia. A ideia é não tratar cada área como uma demanda isolada, mas entender como elas se conectam dentro do crescimento da empresa.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false" aria-controls="a5" id="q5" data-i18n>Quanto tempo leva para ver resultados?<span class="ico" aria-hidden="true"></span></button><div class="ans" id="a5" role="region" aria-labelledby="q5"><div><p data-i18n>Depende do momento da empresa e de qual estrutura precisa ser trabalhada primeiro. Por isso, não prometemos prazos nem números antes do diagnóstico.</p><p data-i18n>No diagnóstico, definimos as prioridades e os indicadores que vão mostrar a evolução, para medir e ajustar sempre.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false" aria-controls="a6" id="q6" data-i18n>A Conexão também implementa tecnologia dentro das estruturações?<span class="ico" aria-hidden="true"></span></button><div class="ans" id="a6" role="region" aria-labelledby="q6"><div><p data-i18n>Sim. Tecnologia é uma das camadas da estruturação.</p><p data-i18n>Dependendo da necessidade da empresa, podemos trabalhar com CRM, automações, organização de funil, dados, indicadores e outras soluções que tornem os processos mais claros, acompanháveis e menos dependentes de controles manuais.</p><p data-i18n>A tecnologia entra para apoiar a operação e o processo, e não apenas como uma ferramenta isolada.</p></div></div></div>
+        <div class="qa"><button type="button" aria-expanded="false" aria-controls="a7" id="q7" data-i18n>Para que tipo de empresa a assessoria da Conexão faz sentido?<span class="ico" aria-hidden="true"></span></button><div class="ans" id="a7" role="region" aria-labelledby="q7"><div><p data-i18n>Principalmente para empresas que já possuem uma operação e querem crescer com mais organização, clareza e direção.</p><p data-i18n>Pode ser uma empresa que já investe em marketing, mas sente dificuldade em converter; que possui equipe comercial, mas ainda depende muito de improviso; que cresceu, mas sua marca não acompanha esse crescimento; ou que percebe que diferentes áreas do negócio não estão funcionando de forma conectada.</p><p data-i18n>A assessoria faz mais sentido quando existe disposição para olhar o negócio além de uma ação pontual e estruturar o que precisa sustentar os próximos passos.</p></div></div></div>
       </div>
-      <div class="sec-cta center" data-reveal><p data-i18n>Ficou alguma dúvida?</p><a class="btn btn-primary pulse wa magnet" style="background:var(--wa)" href="diagnostico.html" data-i18n>Quero meu diagnóstico <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div class="sec-cta center" data-reveal><p data-i18n>Ficou alguma dúvida?</p><a class="btn btn-primary pulse wa magnet" style="background:var(--wa)" href="diagnostico.html" data-i18n>Agendar meu diagnóstico <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
   </div>
 </section>
 </main>
 
-<footer class="foot">
+<footer class="foot foot-min">
   <div class="wrap">
-    <div class="foot-top">
-      <span style="max-width:340px" data-i18n>Assessoria consultiva de marketing e tecnologia. Tudo é conexão.</span>
-      <div class="foot-cols">
-        <div><strong data-i18n>Institucional</strong><a href="privacidade.html" data-i18n>Política de Privacidade</a><a href="termos.html" data-i18n>Termos de Uso</a></div>
-      </div>
-    </div>
-    <div class="wordmark" id="wordmark" aria-hidden="true"><span style="--i:0">C</span><span style="--i:1">O</span><span style="--i:2">N</span><span style="--i:3">E</span><span style="--i:4">X</span><span style="--i:5">Ã</span><span style="--i:6">O</span></div>
-    <div class="foot-bottom">
-      <span>© 2026 Cnx Marketing e Tecnologia · M. Leite Empreendimento em Marketing Ltda · CNPJ 47.633.832/0001-09</span>
-      <span data-i18n>Petrolina-PE · Brasil · Portugal · EUA</span>
-    </div>
+    <img src="assets/img/conexao-logo-branca.png" alt="Conexão" loading="lazy" decoding="async">
+    <span>© 2026 Cnx Marketing e Tecnologia · M. Leite Empreendimento em Marketing Ltda · CNPJ 47.633.832/0001-09</span>
+    <a href="privacidade.html" data-i18n>Política de Privacidade</a>
   </div>
 </footer>
 
@@ -889,7 +916,7 @@ src="https://www.facebook.com/tr?id=1901651080801075&ev=PageView&noscript=1"
 </div>
 
 <script>
-/* As 5 estruturas do método (usadas nos cards da seção 03).
+/* As 4 estruturas do método (usadas nos cards da seção 03).
    Os textos ficam em pt-BR, marcados com tx(), e são traduzidos ao mostrar com t(). */
 var ESTRUTURAS = [
   { id:'branding', nome:tx('Estruturação de Branding'), curto:tx('Branding'),
@@ -907,11 +934,6 @@ var ESTRUTURAS = [
     inclui:[tx('Diagnóstico da operação comercial'),tx('Funil e etapas de venda'),tx('Scripts e padronização de atendimento'),tx('Indicadores e apoio à implantação de CRM')],
     paraQuem:tx('Empresas com equipe de vendas que perde oportunidades por falta de processo, acompanhamento e indicadores.'),
     icon:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M17 11l2 2 4-4"/>' },
-  { id:'ecommerce', nome:tx('Estruturação de E-commerce'), curto:tx('E-commerce'),
-    desc:tx('Loja, jornada de compra e campanhas de produto para vender online com organização e escala.'),
-    inclui:[tx('Planejamento de canais de venda'),tx('Experiência e jornada de compra'),tx('Campanhas para produtos'),tx('Acompanhamento de indicadores')],
-    paraQuem:tx('Empresas que querem vender produtos pela internet, ou que já têm loja online e vendem pouco.'),
-    icon:'<path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>' },
   { id:'tecnologia', nome:tx('Estruturação de Tecnologia'), curto:tx('Tecnologia'),
     desc:tx('Nex Intelligence, automações, IA e dashboards para ter controle total da operação.'),
     inclui:[tx('Implantação da Nex Intelligence (desenvolvida pela Conexão)'),tx('Agentes de IA e automações comerciais'),tx('Integração de canais e ferramentas'),tx('Indicadores, relatórios e suporte')],
@@ -939,14 +961,42 @@ i18n.pronto(function(){
   /* ---- montar conteúdo dinâmico ---- */
   var plans = document.getElementById('plans');
   plans.innerHTML = ESTRUTURAS.map(function(e, i){
-    return '<article class="plan tilt" id="plano-' + e.id + '" data-reveal style="--i:' + (i % 3) + '">' +
+    return '<article class="plan tilt" id="plano-' + e.id + '" data-reveal style="--i:' + (i % 2) + '">' +
       '<div class="plan-top"><span class="ico">' + svgIcon(e.icon, 24) + '</span><span class="n">' + esc(t('Estrutura 0{{n}}', { n: i + 1 })) + '</span></div>' +
-      '<h3>' + esc(t(e.nome)) + '</h3><p>' + esc(t(e.desc)) + '</p>' +
-      '<div class="acts"><a class="btn btn-primary btn-sm" href="diagnostico.html">' + esc(t('Quero esta estrutura')) + ' ' + svgIcon('<path d="M5 12h14M13 6l6 6-6 6"/>', 16) + '</a></div></article>';
+      '<h3>' + esc(t(e.nome)) + '</h3><p>' + esc(t(e.desc)) + '</p></article>';
   }).join('');
 
   var reg = document.getElementById('regTrack'), regHtml = REGIONAIS.map(function(r){ var lg = LOGOS[r[0]]; return '<div class="logo">' + (lg ? '<img src="' + lg + '" alt="' + esc(r[0]) + '">' : '<b style="font-weight:700;letter-spacing:-.01em;font-size:21px">' + esc(r[0]) + '</b>') + '<small>' + esc(t(r[1])) + '</small></div>'; }).join('');
   reg.innerHTML = regHtml + '<div style="display:contents" aria-hidden="true">' + regHtml + '</div>';
+
+  /* ---- formulário do topo: abre o WhatsApp com os dados (igual ao de diagnostico.html) ---- */
+  var WHATSAPP = '5587988578910';
+  function lead(origem){ if (window.fbq) fbq('track', 'Lead', { content_name: origem }); }
+  var form = document.getElementById('leadForm'), formWrap = document.getElementById('formWrap'), sent = document.getElementById('sent');
+  function check(el){
+    var f = el.closest('.field'), m = f.querySelector('.msg'), v = el.value.trim();
+    var ok = el.type === 'tel' ? v.replace(/\D/g,'').length >= 10 : v.length > 0;
+    f.classList.remove('err'); void f.offsetWidth;
+    f.classList.toggle('ok', ok); f.classList.toggle('err', !ok); if (m) m.hidden = ok; return ok;
+  }
+  form.querySelectorAll('input,select').forEach(function(el){
+    el.addEventListener('blur', function(){ if (el.value) check(el); });
+    el.addEventListener('input', function(){ if (el.closest('.field').classList.contains('err')) check(el); });
+  });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var all = true; form.querySelectorAll('[required]').forEach(function(el){ if (!check(el)) all = false; });
+    if (!all) { var first = form.querySelector('.err input,.err select'); if (first) first.focus(); return; }
+    lead('Formulário - topo');
+    var v = function(id){ return document.getElementById(id).value.trim(); };
+    var msg = t('Olá! Quero um diagnóstico da minha empresa.\n\n*Nome:* {{nome}}\n*Telefone:* {{whats}}\n*Faturamento mensal:* {{faturamento}}\n*Cidade:* {{cidade}}\n\n(Enviado pelo site da Conexão)',
+      { nome: v('f-nome'), whats: v('f-whats'), faturamento: v('f-fat'), cidade: v('f-cidade') });
+    var url = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg);
+    document.getElementById('sentWa').href = url;
+    try { window.open(url, '_blank', 'noopener'); } catch (err) {}
+    formWrap.hidden = true; sent.hidden = false;
+  });
+  document.getElementById('resetForm').addEventListener('click', function(){ form.reset(); form.querySelectorAll('.field').forEach(function(f){ f.classList.remove('ok','err'); }); sent.hidden = true; formWrap.hidden = false; });
 
   /* ---- Pixel da Meta: clique num botão que leva ao formulário ----
      Evento personalizado CliqueFormulario, com a seção de onde veio (igual em todos os idiomas). Cada botão conta
@@ -1031,7 +1081,6 @@ i18n.pronto(function(){
     document.querySelectorAll('[data-reveal]').forEach(function(el){ if (el.getBoundingClientRect().top > vh) { el.classList.add('pre'); io.observe(el); } });
     document.querySelectorAll('.split').forEach(function(el){ if (el.getBoundingClientRect().top > vh) { el.classList.add('pre-split'); io.observe(el); } });
     document.querySelectorAll('[data-scramble]').forEach(function(el){ if (el.getBoundingClientRect().top > vh) io.observe(el); });
-    var wm = document.getElementById('wordmark'); wm.classList.add('pre'); io.observe(wm);
     setTimeout(function(){ document.querySelectorAll('.pre,.pre-split').forEach(function(el){ var r = el.getBoundingClientRect(); if (r.top < window.innerHeight) el.classList.remove('pre','pre-split'); }); }, 2500);
     window.addEventListener('scroll', function(){ document.querySelectorAll('.pre,.pre-split').forEach(function(el){ if (el.getBoundingClientRect().top < window.innerHeight * .92) el.classList.remove('pre','pre-split'); }); }, { passive: true });
   }
@@ -1111,8 +1160,7 @@ i18n.pronto(function(){
   }
 
   /* ---- rolagem ---- */
-  var bar = document.getElementById('bar'), steps = document.getElementById('steps'), stepLis = steps.querySelectorAll('li'), tl = document.getElementById('timeline'), tlLis = tl.querySelectorAll('li');
-  var fillEl = document.createElement('span'); fillEl.className = 'fill'; fillEl.setAttribute('aria-hidden','true'); steps.insertBefore(fillEl, steps.firstChild);
+  var bar = document.getElementById('bar'), tl = document.getElementById('timeline'), tlLis = tl.querySelectorAll('li');
   function frac(el, s, e){ var r = el.getBoundingClientRect(), h = window.innerHeight; return Math.max(0, Math.min(1, (h * s - r.top) / (r.height + h * (s - e)))); }
   var ticking = false;
   function onScroll(){
@@ -1120,8 +1168,6 @@ i18n.pronto(function(){
     var d = document.documentElement, max = d.scrollHeight - d.clientHeight, h = window.innerHeight;
     bar.style.transform = 'scaleX(' + (max > 0 ? d.scrollTop / max : 0) + ')';
     if (!reduce) {
-      var p = frac(steps, .85, .4); steps.style.setProperty('--p', p);
-      stepLis.forEach(function(li, i){ li.classList.toggle('on', p >= i / (stepLis.length - 1) - .02); });
       var q = frac(tl, .85, .45); tl.style.setProperty('--p', q);
       tlLis.forEach(function(li, i){ li.classList.toggle('on', q >= i / (tlLis.length - 1) - .02); });
     }

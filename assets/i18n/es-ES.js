@@ -10,7 +10,6 @@ i18n.adicionar('es-ES', {
   "Conexão Marketing e Tecnologia — início": "Conexão Marketing e Tecnologia — inicio",
   "Tecnologia": "Tecnología",
   "Quem somos": "Quiénes somos",
-  "Nosso espaço": "Nuestro espacio",
   "Dúvidas": "Preguntas",
   "Idioma: {{idioma}}": "Idioma: {{idioma}}",
   /* Aviso de idioma: aparece no idioma sugerido, então cada tradução fala do próprio idioma */
@@ -18,14 +17,12 @@ i18n.adicionar('es-ES', {
   "Ver versão do Brasil": "Ver en español",
   "Fechar aviso": "Cerrar aviso",
   "Assessoria consultiva · Petrolina-PE · BR · PT · EUA": "Asesoría consultiva · Petrolina-PE · BR · PT · EE. UU.",
-  "Aumentamos o faturamento da sua empresa com o nosso método #SuperEstruturasCNX": "Aumentamos la facturación de tu empresa con nuestro método #SuperEstruturasCNX",
   "A Conexão é um ecossistema de marketing e tecnologia que estrutura empresas para vender mais, com diagnóstico, estratégia e execução.": "Conexão es un ecosistema de marketing y tecnología que estructura empresas para vender más, con diagnóstico, estrategia y ejecución.",
   "Nome": "Nombre",
   "Seu nome": "Tu nombre",
   "Informe seu nome.": "Indica tu nombre.",
   "(87) 00000-0000": "+34 600 000 000",
   "Use DDD + número.": "Incluye el prefijo del país y el número.",
-  "Quero aumentar meu faturamento": "Quiero aumentar mi facturación",
 
   /* Números */
   "Números da Conexão": "Conexão en cifras",
@@ -37,7 +34,6 @@ i18n.adicionar('es-ES', {
 
   /* Marcas */
   "Marcas que confiam na Conexão": "Marcas que confían en Conexão",
-  "Mais de 15 nichos. <span class=\"hl\">Centenas de empresas.</span>": "Más de 15 nichos. <span class=\"hl\">Cientos de empresas.</span>",
   "Marcas nacionais atendidas": "Marcas nacionales brasileñas atendidas",
   "Clientes regionais por nicho": "Clientes regionales por nicho",
   "Algumas das <strong>centenas de empresas</strong> que já passaram pela Conexão, em <strong>mais de 15 nichos diferentes</strong>.": "Algunas de las <strong>cientos de empresas</strong> que ya han pasado por Conexão, en <strong>más de 15 nichos diferentes</strong>.",
@@ -81,13 +77,6 @@ i18n.adicionar('es-ES', {
   "Scripts e padronização de atendimento": "Guiones y estandarización de la atención",
   "Indicadores e apoio à implantação de CRM": "Indicadores y apoyo en la implantación del CRM",
   "Empresas com equipe de vendas que perde oportunidades por falta de processo, acompanhamento e indicadores.": "Empresas con equipo de ventas que pierde oportunidades por falta de proceso, seguimiento e indicadores.",
-  "Estruturação de E-commerce": "Estructuración de E-commerce",
-  "Loja, jornada de compra e campanhas de produto para vender online com organização e escala.": "Tienda, recorrido de compra y campañas de producto para vender online con organización y escala.",
-  "Planejamento de canais de venda": "Planificación de canales de venta",
-  "Experiência e jornada de compra": "Experiencia y recorrido de compra",
-  "Campanhas para produtos": "Campañas de producto",
-  "Acompanhamento de indicadores": "Seguimiento de indicadores",
-  "Empresas que querem vender produtos pela internet, ou que já têm loja online e vendem pouco.": "Empresas que quieren vender productos por internet, o que ya tienen tienda online y venden poco.",
   "Estruturação de Tecnologia": "Estructuración de Tecnología",
   "Nex Intelligence, automações, IA e dashboards para ter controle total da operação.": "Nex Intelligence, automatizaciones, IA y dashboards para tener control total de la operación.",
   "Implantação da Nex Intelligence (desenvolvida pela Conexão)": "Implantación de Nex Intelligence (desarrollada por Conexão)",
@@ -98,18 +87,12 @@ i18n.adicionar('es-ES', {
   "Branding": "Branding",
   "Conversão": "Conversión",
   "Comercial": "Comercial",
-  "E-commerce": "E-commerce",
 
   /* Planos */
-  "Nossos planos": "Nuestros planes",
-  "Cinco estruturas. <span class=\"hl\">Escolha por onde começar.</span>": "Cinco estructuras. <span class=\"hl\">Elige por dónde empezar.</span>",
-  "Cada plano é uma estrutura do método. Contrate uma ou conecte várias.": "Cada plan es una estructura del método. Contrata una o conecta varias.",
   "Estrutura 0{{n}}": "Estructura 0{{n}}",
-  "Quero esta estrutura": "Quiero esta estructura",
 
   /* Avaliações */
   "Avaliações no Google": "Reseñas en Google",
-  "Quem trabalha com a Conexão <span class=\"hl\">recomenda</span>.": "Quien trabaja con Conexão <span class=\"hl\">la recomienda</span>.",
   "Nota no Google Maps": "Nota en Google Maps",
   "Avaliações de clientes no Google": "Reseñas de clientes en Google",
   "5 de 5 estrelas": "5 de 5 estrellas",
@@ -118,22 +101,8 @@ i18n.adicionar('es-ES', {
   /* Produtos */
 
   /* Como trabalhamos */
-  "Como trabalhamos": "Cómo trabajamos",
-  "Diagnóstico <span class=\"hl\">antes da solução</span>.": "Diagnóstico <span class=\"hl\">antes de la solución</span>.",
-  "Entender": "Entender",
-  "Seu negócio e seu momento.": "Tu negocio y tu momento.",
-  "Diagnosticar": "Diagnosticar",
-  "Qual estrutura trava o crescimento.": "Qué estructura frena el crecimiento.",
-  "Planejar": "Planificar",
-  "Prioridades e indicadores.": "Prioridades e indicadores.",
-  "Estruturar": "Estructurar",
-  "Implantação com sua equipe.": "Implantación con tu equipo.",
-  "Acompanhar": "Acompañar",
-  "Medir e ajustar sempre.": "Medir y ajustar siempre.",
-  "Começar pela etapa 1": "Empezar por la etapa 1",
 
   /* Quem somos */
-  "Começou em casa. Cresceu com <span class=\"hl\">estrutura</span>.": "Empezó en casa. Creció con <span class=\"hl\">estructura</span>.",
   "Marcos Leite começou criando marcas para pequenos negócios e eventos locais. O projeto virou assessoria, e hoje atende empresas no Brasil, em Portugal e nos Estados Unidos.": "Marcos Leite empezó creando marcas para pequeños negocios y eventos locales. El proyecto se convirtió en asesoría, y hoy atiende a empresas en Brasil, Portugal y Estados Unidos.",
   "O início": "El inicio",
   "Design para negócios locais": "Diseño para negocios locales",
@@ -147,7 +116,6 @@ i18n.adicionar('es-ES', {
   "Comercial + CRM": "Comercial + CRM",
 
   /* Nosso espaço */
-  "Venha tomar <span class=\"hl\">um café</span> com a gente.": "Ven a tomar <span class=\"hl\">un café</span> con nosotros.",
   "Fotos do espaço da Conexão": "Fotos del espacio de Conexão",
   "Ampliar: Sede · Galeria Manhattan": "Ampliar: Sede · Galeria Manhattan",
   "Logo da Conexão na parede da sede": "Logo de Conexão en la pared de la sede",
@@ -166,21 +134,12 @@ i18n.adicionar('es-ES', {
   "Mapa da localização da Conexão na Galeria Manhattan, em Petrolina-PE": "Mapa de la ubicación de Conexão en la Galeria Manhattan, en Petrolina-PE",
   "Localização": "Ubicación",
   "Galeria Manhattan, salas 07 e 12": "Galeria Manhattan, salas 07 y 12",
-  "Petrolina-PE. Atendimento presencial com hora marcada e online para todo o Brasil, Portugal e Estados Unidos.": "Petrolina-PE (Brasil). Atención presencial con cita previa y online para todo Brasil, Portugal y Estados Unidos.",
 
   /* Dúvidas */
-  "Antes de conversarmos.": "Antes de hablar.",
-  "O que significa a Conexão ser uma assessoria e não apenas uma agência?": "¿Qué significa que Conexão sea una asesoría y no solo una agencia?",
   "A Conexão atua olhando o negócio de forma integrada. Antes de definir quais ações serão executadas, buscamos entender os gargalos, prioridades e o momento da empresa.": "Conexão trabaja mirando el negocio de forma integrada. Antes de definir qué acciones se van a ejecutar, buscamos entender los cuellos de botella, las prioridades y el momento de la empresa.",
-  "A partir desse diagnóstico, a atuação pode envolver estruturação de branding, conversão, comercial, cultura, e-commerce, marketing e tecnologia. A ideia é não tratar cada área como uma demanda isolada, mas entender como elas se conectam dentro do crescimento da empresa.": "A partir de ese diagnóstico, el trabajo puede incluir la estructuración de branding, conversión, área comercial, cultura, e-commerce, marketing y tecnología. La idea no es tratar cada área como una demanda aislada, sino entender cómo se conectan dentro del crecimiento de la empresa.",
-  "Preciso contratar todas as estruturações da Conexão?": "¿Tengo que contratar todas las estructuraciones de Conexão?",
   "Não. Cada empresa possui um momento e uma necessidade diferente.": "No. Cada empresa tiene un momento y una necesidad diferentes.",
   "O primeiro passo é entender onde estão os principais gargalos do negócio. Algumas empresas podem precisar começar pela estruturação comercial, outras pela marca, conversão, cultura ou operação digital.": "El primer paso es entender dónde están los principales cuellos de botella del negocio. Algunas empresas pueden necesitar empezar por la estructuración comercial; otras, por la marca, la conversión, la cultura o la operación digital.",
   "A estruturação deve acompanhar a prioridade da empresa, e não obrigar o negócio a contratar soluções que não fazem sentido naquele momento.": "La estructuración debe acompañar la prioridad de la empresa, y no obligar al negocio a contratar soluciones que no tienen sentido en ese momento.",
-  "Como saber qual estruturação minha empresa precisa?": "¿Cómo saber qué estructuración necesita mi empresa?",
-  "Isso parte de uma leitura do negócio.": "Todo parte de una lectura del negocio.",
-  "Analisamos pontos como posicionamento da marca, geração e conversão de demanda, processo comercial, atendimento, acompanhamento de oportunidades, equipe, cultura, operação digital e indicadores.": "Analizamos aspectos como el posicionamiento de la marca, la generación y conversión de demanda, el proceso comercial, la atención al cliente, el seguimiento de oportunidades, el equipo, la cultura, la operación digital y los indicadores.",
-  "O objetivo é identificar onde existe um desalinhamento entre o crescimento que a empresa busca e a estrutura que ela possui hoje.": "El objetivo es identificar dónde hay un desajuste entre el crecimiento que busca la empresa y la estructura que tiene hoy.",
   "A Conexão também implementa tecnologia dentro das estruturações?": "¿Conexão también implementa tecnología dentro de las estructuraciones?",
   "Sim. Tecnologia é uma das camadas da estruturação.": "Sí. La tecnología es una de las capas de la estructuración.",
   "Dependendo da necessidade da empresa, podemos trabalhar com CRM, automações, organização de funil, dados, indicadores e outras soluções que tornem os processos mais claros, acompanháveis e menos dependentes de controles manuais.": "Según la necesidad de la empresa, podemos trabajar con CRM, automatizaciones, organización del embudo, datos, indicadores y otras soluciones que hagan los procesos más claros, más fáciles de seguir y menos dependientes de controles manuales.",
@@ -197,18 +156,13 @@ i18n.adicionar('es-ES', {
   "Galeria Manhattan, salas 07 e 12 · Petrolina-PE": "Galeria Manhattan, salas 07 y 12 · Petrolina-PE",
   "Selecione": "Selecciona",
   "Escolha uma opção.": "Elige una opción.",
-  "Enviar pelo WhatsApp": "Enviar por WhatsApp",
   "Quase lá!": "¡Casi listo!",
   "Abrimos o WhatsApp com seus dados preenchidos. É só tocar em enviar.": "Hemos abierto WhatsApp con tus datos. Solo tienes que tocar enviar.",
   "Abrir o WhatsApp": "Abrir WhatsApp",
   "Preencher de novo": "Rellenar de nuevo",
 
   /* Rodapé */
-  "Assessoria consultiva de marketing e tecnologia. Tudo é conexão.": "Asesoría consultiva de marketing y tecnología. Todo es conexión.",
-  "Institucional": "Institucional",
   "Política de Privacidade": "Política de privacidad",
-  "Termos de Uso": "Términos de uso",
-  "Petrolina-PE · Brasil · Portugal · EUA": "Petrolina-PE · Brasil · Portugal · EE. UU.",
 
   /* AlicIA */
 
@@ -225,25 +179,47 @@ i18n.adicionar('es-ES', {
 
   /* Estrutura da landing page: faturamento, cidade, CTA do diagnóstico, FAQ e página /diagnostico */
   "Faturamento mensal": "Facturación mensual",
-  "Até R$ 20 mil": "Hasta R$ 20 mil",
-  "R$ 20 mil a R$ 50 mil": "De R$ 20 mil a R$ 50 mil",
   "R$ 50 mil a R$ 100 mil": "De R$ 50 mil a R$ 100 mil",
-  "R$ 100 mil a R$ 500 mil": "De R$ 100 mil a R$ 500 mil",
-  "Acima de R$ 500 mil": "Más de R$ 500 mil",
   "Cidade": "Ciudad",
   "Ex.: Petrolina-PE": "Ej.: Petrolina-PE",
   "Informe sua cidade.": "Indica tu ciudad.",
   "Quero meu diagnóstico": "Quiero mi diagnóstico",
-  "A Conexão atende empresas de Juazeiro e de outras cidades?": "¿Conexão atiende a empresas de Juazeiro y de otras ciudades?",
   "Sim. Nossa sede fica na Galeria Manhattan, salas 07 e 12, em Petrolina-PE, com atendimento presencial com hora marcada.": "Sí. Nuestra sede está en la Galeria Manhattan, salas 07 y 12, en Petrolina-PE (Brasil), con atención presencial con cita previa.",
-  "Para Juazeiro e outras cidades, o atendimento também acontece online, para todo o Brasil, Portugal e Estados Unidos.": "Para Juazeiro y otras ciudades, la atención también es online, para todo Brasil, Portugal y Estados Unidos.",
-  "O que acontece depois que eu preencho o formulário?": "¿Qué pasa después de completar el formulario?",
-  "Seus dados chegam pelo WhatsApp da Conexão, e a nossa equipe retorna para marcar uma conversa.": "Tus datos llegan al WhatsApp de Conexão y nuestro equipo te responde para agendar una conversación.",
   "O primeiro passo é entender o seu negócio e o seu momento. A partir disso, diagnosticamos qual estrutura trava o crescimento da sua empresa.": "El primer paso es entender tu negocio y tu momento. A partir de ahí, diagnosticamos qué estructura frena el crecimiento de tu empresa.",
   "Diagnóstico da sua empresa · Conexão": "Diagnóstico de tu empresa · Conexão",
-  "Preencha seus dados": "Completa tus datos",
   /* LP de conversão em 7 seções */
   "Nota 5,0 de 5 no Google": "Nota 5,0 de 5 en Google",
-  "Telefone": "Teléfono",
-  "Olá! Quero um diagnóstico da minha empresa.\n\n*Nome:* {{nome}}\n*Telefone:* {{whats}}\n*Faturamento mensal:* {{faturamento}}\n*Cidade:* {{cidade}}\n\n(Enviado pelo site da Conexão)": "¡Hola! Quiero un diagnóstico de mi empresa.\n\n*Nombre:* {{nome}}\n*Teléfono:* {{whats}}\n*Facturación mensual:* {{faturamento}}\n*Ciudad:* {{cidade}}\n\n(Enviado desde la web de Conexão)"
+  "Olá! Quero um diagnóstico da minha empresa.\n\n*Nome:* {{nome}}\n*Telefone:* {{whats}}\n*Faturamento mensal:* {{faturamento}}\n*Cidade:* {{cidade}}\n\n(Enviado pelo site da Conexão)": "¡Hola! Quiero un diagnóstico de mi empresa.\n\n*Nombre:* {{nome}}\n*Teléfono:* {{whats}}\n*Facturación mensual:* {{faturamento}}\n*Ciudad:* {{cidade}}\n\n(Enviado desde la web de Conexão)",
+  /* LP no formato do PDF Estrutura_Landing_Page_Conexao2 */
+  "Sua empresa cresceu. Agora sua estrutura precisa acompanhar.": "Tu empresa ha crecido. Ahora tu estructura necesita acompañarla.",
+  "Integramos branding, conversão, comercial e tecnologia com o método Superestrutura Conexão.": "Integramos branding, conversión, área comercial y tecnología con el método Superestrutura Conexão.",
+  "Agende seu diagnóstico": "Agenda tu diagnóstico",
+  "Telefone (WhatsApp)": "Teléfono (WhatsApp)",
+  "Até R$ 50 mil": "Hasta R$ 50 mil",
+  "R$ 100 mil a R$ 150 mil": "De R$ 100 mil a R$ 150 mil",
+  "Acima de R$ 150 mil": "Más de R$ 150 mil",
+  "Agendar meu diagnóstico": "Agendar mi diagnóstico",
+  "Empresas que estruturam o crescimento <span class=\"hl\">com a Conexão</span>": "Empresas que estructuran su crecimiento <span class=\"hl\">con Conexão</span>",
+  "Métodos e soluções": "Métodos y soluciones",
+  "Método <span class=\"hl\">Superestrutura Conexão</span>": "Método <span class=\"hl\">Superestrutura Conexão</span>",
+  "Quatro estruturas conectadas para sua empresa crescer com controle.": "Cuatro estructuras conectadas para que tu empresa crezca con control.",
+  "O que nossos <span class=\"hl\">clientes dizem</span>": "Lo que dicen <span class=\"hl\">nuestros clientes</span>",
+  "Onde <span class=\"hl\">estamos</span>": "Dónde <span class=\"hl\">estamos</span>",
+  "Endereço": "Dirección",
+  "Petrolina-PE. Atendimento presencial com hora marcada e online para Brasil, Portugal, Espanha e Estados Unidos.": "Petrolina-PE (Brasil). Atención presencial con cita previa y online para Brasil, Portugal, España y Estados Unidos.",
+  "Mais do que marketing: <span class=\"hl\">estrutura para crescer</span>": "Más que marketing: <span class=\"hl\">estructura para crecer</span>",
+  "Conexão = Estrutura · Tudo é Conexão": "Conexão = Estructura · Tudo é Conexão",
+  "Perguntas <span class=\"hl\">frequentes</span>": "Preguntas <span class=\"hl\">frecuentes</span>",
+  "O que é o diagnóstico e como ele funciona?": "¿Qué es el diagnóstico y cómo funciona?",
+  "São cinco etapas: entender o seu negócio, diagnosticar o que trava o crescimento, planejar prioridades e indicadores, estruturar com a sua equipe e acompanhar, medindo e ajustando sempre.": "Son cinco etapas: entender tu negocio, diagnosticar qué frena el crecimiento, planificar prioridades e indicadores, estructurar con tu equipo y acompañar, midiendo y ajustando siempre.",
+  "Depois que você preenche o formulário, seus dados chegam pelo WhatsApp da Conexão, e a nossa equipe retorna para marcar uma conversa.": "Después de rellenar el formulario, tus datos llegan al WhatsApp de Conexão y nuestro equipo te responde para agendar una conversación.",
+  "Preciso contratar as 4 estruturas?": "¿Necesito contratar las 4 estructuras?",
+  "Vocês atendem empresas fora de Petrolina?": "¿Atienden a empresas fuera de Petrolina?",
+  "Para Juazeiro e outras cidades, o atendimento também acontece online, para Brasil, Portugal, Espanha e Estados Unidos.": "Para Juazeiro y otras ciudades, la atención también es online, para Brasil, Portugal, España y Estados Unidos.",
+  "A Conexão é uma agência de marketing?": "¿Conexão es una agencia de marketing?",
+  "Não. A Conexão estrutura o negócio.": "No. Conexão estructura el negocio.",
+  "A partir desse diagnóstico, a atuação pode envolver branding, conversão, comercial e tecnologia. A ideia é não tratar cada área como uma demanda isolada, mas entender como elas se conectam dentro do crescimento da empresa.": "A partir de ese diagnóstico, el trabajo puede incluir branding, conversión, área comercial y tecnología. La idea no es tratar cada área como una demanda aislada, sino entender cómo se conectan dentro del crecimiento de la empresa.",
+  "Quanto tempo leva para ver resultados?": "¿Cuánto tiempo se tarda en ver resultados?",
+  "Depende do momento da empresa e de qual estrutura precisa ser trabalhada primeiro. Por isso, não prometemos prazos nem números antes do diagnóstico.": "Depende del momento de la empresa y de qué estructura hay que trabajar primero. Por eso, no prometemos plazos ni números antes del diagnóstico.",
+  "No diagnóstico, definimos as prioridades e os indicadores que vão mostrar a evolução, para medir e ajustar sempre.": "En el diagnóstico definimos las prioridades y los indicadores que mostrarán la evolución, para medir y ajustar siempre."
 });

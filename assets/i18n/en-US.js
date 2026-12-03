@@ -10,7 +10,6 @@ i18n.adicionar('en-US', {
   "Conexão Marketing e Tecnologia — início": "Conexão Marketing e Tecnologia — home",
   "Tecnologia": "Technology",
   "Quem somos": "About us",
-  "Nosso espaço": "Our space",
   "Dúvidas": "FAQ",
   "Idioma: {{idioma}}": "Language: {{idioma}}",
   /* Aviso de idioma: aparece no idioma sugerido, então cada tradução fala do próprio idioma */
@@ -18,14 +17,12 @@ i18n.adicionar('en-US', {
   "Ver versão do Brasil": "View in English",
   "Fechar aviso": "Close notice",
   "Assessoria consultiva · Petrolina-PE · BR · PT · EUA": "Consulting firm · Petrolina-PE · BR · PT · US",
-  "Aumentamos o faturamento da sua empresa com o nosso método #SuperEstruturasCNX": "We grow your company's revenue with our #SuperEstruturasCNX method",
   "A Conexão é um ecossistema de marketing e tecnologia que estrutura empresas para vender mais, com diagnóstico, estratégia e execução.": "Conexão is a marketing and technology ecosystem that structures companies to sell more, with diagnosis, strategy and execution.",
   "Nome": "Name",
   "Seu nome": "Your name",
   "Informe seu nome.": "Enter your name.",
   "(87) 00000-0000": "+1 (555) 000-0000",
   "Use DDD + número.": "Include country code + number.",
-  "Quero aumentar meu faturamento": "I want to grow my revenue",
 
   /* Números */
   "Números da Conexão": "Conexão in numbers",
@@ -37,7 +34,6 @@ i18n.adicionar('en-US', {
 
   /* Marcas */
   "Marcas que confiam na Conexão": "Brands that trust Conexão",
-  "Mais de 15 nichos. <span class=\"hl\">Centenas de empresas.</span>": "More than 15 niches. <span class=\"hl\">Hundreds of companies.</span>",
   "Marcas nacionais atendidas": "Brazilian national brands served",
   "Clientes regionais por nicho": "Regional clients by niche",
   "Algumas das <strong>centenas de empresas</strong> que já passaram pela Conexão, em <strong>mais de 15 nichos diferentes</strong>.": "Some of the <strong>hundreds of companies</strong> that have worked with Conexão, across <strong>more than 15 different niches</strong>.",
@@ -81,13 +77,6 @@ i18n.adicionar('en-US', {
   "Scripts e padronização de atendimento": "Scripts and standardized customer service",
   "Indicadores e apoio à implantação de CRM": "KPIs and CRM implementation support",
   "Empresas com equipe de vendas que perde oportunidades por falta de processo, acompanhamento e indicadores.": "Companies with sales teams that lose opportunities due to a lack of process, follow-up and KPIs.",
-  "Estruturação de E-commerce": "E-commerce Structure",
-  "Loja, jornada de compra e campanhas de produto para vender online com organização e escala.": "Store, buying journey and product campaigns to sell online with organization and scale.",
-  "Planejamento de canais de venda": "Sales channel planning",
-  "Experiência e jornada de compra": "Shopping experience and journey",
-  "Campanhas para produtos": "Product campaigns",
-  "Acompanhamento de indicadores": "KPI tracking",
-  "Empresas que querem vender produtos pela internet, ou que já têm loja online e vendem pouco.": "Companies that want to sell products online, or that already have an online store and sell little.",
   "Estruturação de Tecnologia": "Technology Structure",
   "Nex Intelligence, automações, IA e dashboards para ter controle total da operação.": "Nex Intelligence, automations, AI and dashboards for full control of your operation.",
   "Implantação da Nex Intelligence (desenvolvida pela Conexão)": "Nex Intelligence implementation (built by Conexão)",
@@ -98,18 +87,12 @@ i18n.adicionar('en-US', {
   "Branding": "Branding",
   "Conversão": "Conversion",
   "Comercial": "Sales",
-  "E-commerce": "E-commerce",
 
   /* Planos */
-  "Nossos planos": "Our plans",
-  "Cinco estruturas. <span class=\"hl\">Escolha por onde começar.</span>": "Five structures. <span class=\"hl\">Choose where to start.</span>",
-  "Cada plano é uma estrutura do método. Contrate uma ou conecte várias.": "Each plan is one structure of the method. Hire one or connect several.",
   "Estrutura 0{{n}}": "Structure 0{{n}}",
-  "Quero esta estrutura": "I want this structure",
 
   /* Avaliações */
   "Avaliações no Google": "Google reviews",
-  "Quem trabalha com a Conexão <span class=\"hl\">recomenda</span>.": "Those who work with Conexão <span class=\"hl\">recommend it</span>.",
   "Nota no Google Maps": "Rating on Google Maps",
   "Avaliações de clientes no Google": "Client reviews on Google",
   "5 de 5 estrelas": "5 out of 5 stars",
@@ -118,22 +101,8 @@ i18n.adicionar('en-US', {
   /* Produtos */
 
   /* Como trabalhamos */
-  "Como trabalhamos": "How we work",
-  "Diagnóstico <span class=\"hl\">antes da solução</span>.": "Diagnosis <span class=\"hl\">before the solution</span>.",
-  "Entender": "Understand",
-  "Seu negócio e seu momento.": "Your business and where it stands.",
-  "Diagnosticar": "Diagnose",
-  "Qual estrutura trava o crescimento.": "Which structure is holding back growth.",
-  "Planejar": "Plan",
-  "Prioridades e indicadores.": "Priorities and KPIs.",
-  "Estruturar": "Structure",
-  "Implantação com sua equipe.": "Implementation with your team.",
-  "Acompanhar": "Follow up",
-  "Medir e ajustar sempre.": "Always measure and adjust.",
-  "Começar pela etapa 1": "Start with step 1",
 
   /* Quem somos */
-  "Começou em casa. Cresceu com <span class=\"hl\">estrutura</span>.": "It started at home. It grew with <span class=\"hl\">structure</span>.",
   "Marcos Leite começou criando marcas para pequenos negócios e eventos locais. O projeto virou assessoria, e hoje atende empresas no Brasil, em Portugal e nos Estados Unidos.": "Marcos Leite started out creating brands for small businesses and local events. The project became a consulting firm, and today it serves companies in Brazil, Portugal and the United States.",
   "O início": "The beginning",
   "Design para negócios locais": "Design for local businesses",
@@ -147,7 +116,6 @@ i18n.adicionar('en-US', {
   "Comercial + CRM": "Sales + CRM",
 
   /* Nosso espaço */
-  "Venha tomar <span class=\"hl\">um café</span> com a gente.": "Come have <span class=\"hl\">a coffee</span> with us.",
   "Fotos do espaço da Conexão": "Photos of the Conexão office",
   "Ampliar: Sede · Galeria Manhattan": "Enlarge: Headquarters · Galeria Manhattan",
   "Logo da Conexão na parede da sede": "Conexão logo on the headquarters wall",
@@ -166,21 +134,12 @@ i18n.adicionar('en-US', {
   "Mapa da localização da Conexão na Galeria Manhattan, em Petrolina-PE": "Map of Conexão's location at Galeria Manhattan, in Petrolina-PE",
   "Localização": "Location",
   "Galeria Manhattan, salas 07 e 12": "Galeria Manhattan, suites 07 and 12",
-  "Petrolina-PE. Atendimento presencial com hora marcada e online para todo o Brasil, Portugal e Estados Unidos.": "Petrolina-PE, Brazil. In-person meetings by appointment and online service across Brazil, Portugal and the United States.",
 
   /* Dúvidas */
-  "Antes de conversarmos.": "Before we talk.",
-  "O que significa a Conexão ser uma assessoria e não apenas uma agência?": "What does it mean for Conexão to be a consulting firm and not just an agency?",
   "A Conexão atua olhando o negócio de forma integrada. Antes de definir quais ações serão executadas, buscamos entender os gargalos, prioridades e o momento da empresa.": "Conexão looks at the business as a whole. Before defining which actions will be carried out, we seek to understand the company's bottlenecks, priorities and current stage.",
-  "A partir desse diagnóstico, a atuação pode envolver estruturação de branding, conversão, comercial, cultura, e-commerce, marketing e tecnologia. A ideia é não tratar cada área como uma demanda isolada, mas entender como elas se conectam dentro do crescimento da empresa.": "Based on this diagnosis, our work may involve structuring branding, conversion, sales, culture, e-commerce, marketing and technology. The idea is not to treat each area as an isolated request, but to understand how they connect within the company's growth.",
-  "Preciso contratar todas as estruturações da Conexão?": "Do I need to hire all of Conexão's structures?",
   "Não. Cada empresa possui um momento e uma necessidade diferente.": "No. Every company is at a different stage and has different needs.",
   "O primeiro passo é entender onde estão os principais gargalos do negócio. Algumas empresas podem precisar começar pela estruturação comercial, outras pela marca, conversão, cultura ou operação digital.": "The first step is to understand where the business's main bottlenecks are. Some companies may need to start with sales structuring, others with the brand, conversion, culture or digital operations.",
   "A estruturação deve acompanhar a prioridade da empresa, e não obrigar o negócio a contratar soluções que não fazem sentido naquele momento.": "Structuring should follow the company's priorities, not force the business to hire solutions that don't make sense at that moment.",
-  "Como saber qual estruturação minha empresa precisa?": "How do I know which structure my company needs?",
-  "Isso parte de uma leitura do negócio.": "It starts with a reading of the business.",
-  "Analisamos pontos como posicionamento da marca, geração e conversão de demanda, processo comercial, atendimento, acompanhamento de oportunidades, equipe, cultura, operação digital e indicadores.": "We analyze points such as brand positioning, demand generation and conversion, sales process, customer service, opportunity follow-up, team, culture, digital operations and KPIs.",
-  "O objetivo é identificar onde existe um desalinhamento entre o crescimento que a empresa busca e a estrutura que ela possui hoje.": "The goal is to identify where there is a misalignment between the growth the company is seeking and the structure it has today.",
   "A Conexão também implementa tecnologia dentro das estruturações?": "Does Conexão also implement technology as part of the structuring?",
   "Sim. Tecnologia é uma das camadas da estruturação.": "Yes. Technology is one of the layers of structuring.",
   "Dependendo da necessidade da empresa, podemos trabalhar com CRM, automações, organização de funil, dados, indicadores e outras soluções que tornem os processos mais claros, acompanháveis e menos dependentes de controles manuais.": "Depending on the company's needs, we can work with CRM, automations, pipeline organization, data, KPIs and other solutions that make processes clearer, easier to track and less dependent on manual controls.",
@@ -197,18 +156,13 @@ i18n.adicionar('en-US', {
   "Galeria Manhattan, salas 07 e 12 · Petrolina-PE": "Galeria Manhattan, suites 07 and 12 · Petrolina-PE",
   "Selecione": "Select",
   "Escolha uma opção.": "Choose an option.",
-  "Enviar pelo WhatsApp": "Send via WhatsApp",
   "Quase lá!": "Almost there!",
   "Abrimos o WhatsApp com seus dados preenchidos. É só tocar em enviar.": "We opened WhatsApp with your details filled in. Just tap send.",
   "Abrir o WhatsApp": "Open WhatsApp",
   "Preencher de novo": "Fill in again",
 
   /* Rodapé */
-  "Assessoria consultiva de marketing e tecnologia. Tudo é conexão.": "Marketing and technology consulting. It's all about connection.",
-  "Institucional": "Company",
   "Política de Privacidade": "Privacy Policy",
-  "Termos de Uso": "Terms of Use",
-  "Petrolina-PE · Brasil · Portugal · EUA": "Petrolina-PE · Brazil · Portugal · USA",
 
   /* AlicIA */
 
@@ -225,25 +179,47 @@ i18n.adicionar('en-US', {
 
   /* Estrutura da landing page: faturamento, cidade, CTA do diagnóstico, FAQ e página /diagnostico */
   "Faturamento mensal": "Monthly revenue",
-  "Até R$ 20 mil": "Up to R$ 20k",
-  "R$ 20 mil a R$ 50 mil": "R$ 20k to R$ 50k",
   "R$ 50 mil a R$ 100 mil": "R$ 50k to R$ 100k",
-  "R$ 100 mil a R$ 500 mil": "R$ 100k to R$ 500k",
-  "Acima de R$ 500 mil": "Over R$ 500k",
   "Cidade": "City",
   "Ex.: Petrolina-PE": "E.g. Petrolina-PE",
   "Informe sua cidade.": "Enter your city.",
   "Quero meu diagnóstico": "Get my diagnosis",
-  "A Conexão atende empresas de Juazeiro e de outras cidades?": "Does Conexão work with companies in Juazeiro and other cities?",
   "Sim. Nossa sede fica na Galeria Manhattan, salas 07 e 12, em Petrolina-PE, com atendimento presencial com hora marcada.": "Yes. Our office is at Galeria Manhattan, suites 07 and 12, in Petrolina-PE, Brazil, with in-person meetings by appointment.",
-  "Para Juazeiro e outras cidades, o atendimento também acontece online, para todo o Brasil, Portugal e Estados Unidos.": "For Juazeiro and other cities, we also work online, across Brazil, Portugal and the United States.",
-  "O que acontece depois que eu preencho o formulário?": "What happens after I fill out the form?",
-  "Seus dados chegam pelo WhatsApp da Conexão, e a nossa equipe retorna para marcar uma conversa.": "Your details reach Conexão on WhatsApp, and our team gets back to you to schedule a conversation.",
   "O primeiro passo é entender o seu negócio e o seu momento. A partir disso, diagnosticamos qual estrutura trava o crescimento da sua empresa.": "The first step is understanding your business and where it stands. From there, we diagnose which structure is holding your company's growth back.",
   "Diagnóstico da sua empresa · Conexão": "Your company's diagnosis · Conexão",
-  "Preencha seus dados": "Fill in your details",
   /* LP de conversão em 7 seções */
   "Nota 5,0 de 5 no Google": "Rated 5.0 out of 5 on Google",
-  "Telefone": "Phone",
-  "Olá! Quero um diagnóstico da minha empresa.\n\n*Nome:* {{nome}}\n*Telefone:* {{whats}}\n*Faturamento mensal:* {{faturamento}}\n*Cidade:* {{cidade}}\n\n(Enviado pelo site da Conexão)": "Hi! I'd like a diagnosis of my company.\n\n*Name:* {{nome}}\n*Phone:* {{whats}}\n*Monthly revenue:* {{faturamento}}\n*City:* {{cidade}}\n\n(Sent from the Conexão website)"
+  "Olá! Quero um diagnóstico da minha empresa.\n\n*Nome:* {{nome}}\n*Telefone:* {{whats}}\n*Faturamento mensal:* {{faturamento}}\n*Cidade:* {{cidade}}\n\n(Enviado pelo site da Conexão)": "Hi! I'd like a diagnosis of my company.\n\n*Name:* {{nome}}\n*Phone:* {{whats}}\n*Monthly revenue:* {{faturamento}}\n*City:* {{cidade}}\n\n(Sent from the Conexão website)",
+  /* LP no formato do PDF Estrutura_Landing_Page_Conexao2 */
+  "Sua empresa cresceu. Agora sua estrutura precisa acompanhar.": "Your company has grown. Now your structure needs to keep up.",
+  "Integramos branding, conversão, comercial e tecnologia com o método Superestrutura Conexão.": "We integrate branding, conversion, sales and technology with the Superestrutura Conexão method.",
+  "Agende seu diagnóstico": "Book your diagnosis",
+  "Telefone (WhatsApp)": "Phone (WhatsApp)",
+  "Até R$ 50 mil": "Up to R$ 50k",
+  "R$ 100 mil a R$ 150 mil": "R$ 100k to R$ 150k",
+  "Acima de R$ 150 mil": "Over R$ 150k",
+  "Agendar meu diagnóstico": "Book my diagnosis",
+  "Empresas que estruturam o crescimento <span class=\"hl\">com a Conexão</span>": "Companies that structure their growth <span class=\"hl\">with Conexão</span>",
+  "Métodos e soluções": "Methods and solutions",
+  "Método <span class=\"hl\">Superestrutura Conexão</span>": "The <span class=\"hl\">Superestrutura Conexão</span> method",
+  "Quatro estruturas conectadas para sua empresa crescer com controle.": "Four connected structures for your company to grow with control.",
+  "O que nossos <span class=\"hl\">clientes dizem</span>": "What our <span class=\"hl\">clients say</span>",
+  "Onde <span class=\"hl\">estamos</span>": "Where <span class=\"hl\">we are</span>",
+  "Endereço": "Address",
+  "Petrolina-PE. Atendimento presencial com hora marcada e online para Brasil, Portugal, Espanha e Estados Unidos.": "Petrolina-PE, Brazil. In-person meetings by appointment and online service for Brazil, Portugal, Spain and the United States.",
+  "Mais do que marketing: <span class=\"hl\">estrutura para crescer</span>": "More than marketing: <span class=\"hl\">structure to grow</span>",
+  "Conexão = Estrutura · Tudo é Conexão": "Conexão = Structure · Tudo é Conexão",
+  "Perguntas <span class=\"hl\">frequentes</span>": "Frequently asked <span class=\"hl\">questions</span>",
+  "O que é o diagnóstico e como ele funciona?": "What is the diagnosis and how does it work?",
+  "São cinco etapas: entender o seu negócio, diagnosticar o que trava o crescimento, planejar prioridades e indicadores, estruturar com a sua equipe e acompanhar, medindo e ajustando sempre.": "There are five steps: understanding your business, diagnosing what holds back growth, planning priorities and indicators, building the structure with your team, and following up, always measuring and adjusting.",
+  "Depois que você preenche o formulário, seus dados chegam pelo WhatsApp da Conexão, e a nossa equipe retorna para marcar uma conversa.": "After you fill in the form, your details reach Conexão on WhatsApp, and our team gets back to you to schedule a conversation.",
+  "Preciso contratar as 4 estruturas?": "Do I need to hire all 4 structures?",
+  "Vocês atendem empresas fora de Petrolina?": "Do you work with companies outside Petrolina?",
+  "Para Juazeiro e outras cidades, o atendimento também acontece online, para Brasil, Portugal, Espanha e Estados Unidos.": "For Juazeiro and other cities, we also work online, for Brazil, Portugal, Spain and the United States.",
+  "A Conexão é uma agência de marketing?": "Is Conexão a marketing agency?",
+  "Não. A Conexão estrutura o negócio.": "No. Conexão structures the business.",
+  "A partir desse diagnóstico, a atuação pode envolver branding, conversão, comercial e tecnologia. A ideia é não tratar cada área como uma demanda isolada, mas entender como elas se conectam dentro do crescimento da empresa.": "Based on this diagnosis, our work may involve branding, conversion, sales and technology. The idea is not to treat each area as an isolated request, but to understand how they connect within the company's growth.",
+  "Quanto tempo leva para ver resultados?": "How long does it take to see results?",
+  "Depende do momento da empresa e de qual estrutura precisa ser trabalhada primeiro. Por isso, não prometemos prazos nem números antes do diagnóstico.": "It depends on where the company is and which structure needs work first. That's why we don't promise timelines or numbers before the diagnosis.",
+  "No diagnóstico, definimos as prioridades e os indicadores que vão mostrar a evolução, para medir e ajustar sempre.": "In the diagnosis, we set the priorities and the indicators that will show progress, so we can always measure and adjust."
 });

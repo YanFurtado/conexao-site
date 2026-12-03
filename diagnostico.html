@@ -170,7 +170,7 @@ src="https://www.facebook.com/tr?id=1901651080801075&ev=PageView&noscript=1"
 </main>
 
 <script>
-var WHATSAPP = '5587988578910';
+var WHATSAPP = '557488056401';
 i18n.pronto(function(){
   var t = i18n.t;
   function lead(origem){ if (window.fbq) fbq('track', 'Lead', { content_name: origem }); }
@@ -191,7 +191,7 @@ i18n.pronto(function(){
     if (!all) { var first = form.querySelector('.err input,.err select'); if (first) first.focus(); return; }
     lead('Formulário - diagnostico');
     var v = function(id){ return document.getElementById(id).value.trim(); };
-    var msg = t('Olá! Quero um diagnóstico da minha empresa.\n\n*Nome:* {{nome}}\n*Telefone:* {{whats}}\n*Faturamento mensal:* {{faturamento}}\n*Cidade:* {{cidade}}\n\n(Enviado pelo site da Conexão)',
+    var msg = t('Olá! Quero um diagnóstico da minha empresa.\n\n*Nome:* {{nome}}\n*Telefone:* {{whats}}\n*Faturamento mensal:* {{faturamento}}\n*Cidade:* {{cidade}}\n\nVim pelo site da Conexão',
       { nome: v('f-nome'), whats: v('f-whats'), faturamento: v('f-fat'), cidade: v('f-cidade') });
     var url = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg);
     document.getElementById('sentWa').href = url;

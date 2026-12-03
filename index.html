@@ -985,7 +985,7 @@ i18n.pronto(function(){
   reg.innerHTML = regHtml + '<div style="display:contents" aria-hidden="true">' + regHtml + '</div>';
 
   /* ---- formulário do topo: abre o WhatsApp com os dados (igual ao de diagnostico.html) ---- */
-  var WHATSAPP = '5587988578910';
+  var WHATSAPP = '557488056401';
   function lead(origem){ if (window.fbq) fbq('track', 'Lead', { content_name: origem }); }
   var form = document.getElementById('leadForm'), formWrap = document.getElementById('formWrap'), sent = document.getElementById('sent');
   function check(el){
@@ -1004,7 +1004,7 @@ i18n.pronto(function(){
     if (!all) { var first = form.querySelector('.err input,.err select'); if (first) first.focus(); return; }
     lead('Formulário - topo');
     var v = function(id){ return document.getElementById(id).value.trim(); };
-    var msg = t('Olá! Quero um diagnóstico da minha empresa.\n\n*Nome:* {{nome}}\n*Telefone:* {{whats}}\n*Faturamento mensal:* {{faturamento}}\n*Cidade:* {{cidade}}\n\n(Enviado pelo site da Conexão)',
+    var msg = t('Olá! Quero um diagnóstico da minha empresa.\n\n*Nome:* {{nome}}\n*Telefone:* {{whats}}\n*Faturamento mensal:* {{faturamento}}\n*Cidade:* {{cidade}}\n\nVim pelo site da Conexão',
       { nome: v('f-nome'), whats: v('f-whats'), faturamento: v('f-fat'), cidade: v('f-cidade') });
     var url = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg);
     document.getElementById('sentWa').href = url;

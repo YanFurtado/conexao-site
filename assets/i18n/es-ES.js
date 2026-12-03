@@ -189,7 +189,7 @@ i18n.adicionar('es-ES', {
   "Diagnóstico da sua empresa · Conexão": "Diagnóstico de tu empresa · Conexão",
   /* LP de conversão em 7 seções */
   "Nota 5,0 de 5 no Google": "Nota 5,0 de 5 en Google",
-  "Olá! Quero um diagnóstico da minha empresa.\n\n*Nome:* {{nome}}\n*Telefone:* {{whats}}\n*Faturamento mensal:* {{faturamento}}\n*Cidade:* {{cidade}}\n\n(Enviado pelo site da Conexão)": "¡Hola! Quiero un diagnóstico de mi empresa.\n\n*Nombre:* {{nome}}\n*Teléfono:* {{whats}}\n*Facturación mensual:* {{faturamento}}\n*Ciudad:* {{cidade}}\n\n(Enviado desde la web de Conexão)",
+  "Olá! Quero um diagnóstico da minha empresa.\n\n*Nome:* {{nome}}\n*Telefone:* {{whats}}\n*Faturamento mensal:* {{faturamento}}\n*Cidade:* {{cidade}}\n\nVim pelo site da Conexão": "¡Hola! Quiero un diagnóstico de mi empresa.\n\n*Nombre:* {{nome}}\n*Teléfono:* {{whats}}\n*Facturación mensual:* {{faturamento}}\n*Ciudad:* {{cidade}}\n\nVine por la web de Conexão",
   /* LP no formato do PDF Estrutura_Landing_Page_Conexao2 */
   "Sua empresa cresceu. Agora sua estrutura precisa acompanhar.": "Tu empresa ha crecido. Ahora tu estructura necesita acompañarla.",
   "Integramos branding, conversão, comercial e tecnologia com o método Superestrutura Conexão.": "Integramos branding, conversión, área comercial y tecnología con el método Superestrutura Conexão.",

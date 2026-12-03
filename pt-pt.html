@@ -554,7 +554,22 @@ form{display:flex;flex-direction:column;gap:12px}
 /* a headline + formulário ocupam a primeira tela inteira (descontando o cabeçalho de 69px) */
 .hero{min-height:calc(100vh - 69px);min-height:calc(100svh - 69px);display:flex;align-items:center}
 .hero .wrap{width:100%}
-@media (min-width:901px){.hero .h1{font-size:clamp(40px,4.4vw,64px);max-width:none}}
+/* computador: topo mais largo e elementos maiores, acompanhando a largura e a altura da tela */
+@media (min-width:901px){
+  .top .wrap,.hero .wrap{max-width:1520px}
+  .hero .wrap{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(48px,5vw,104px)}
+  .hero-copy{gap:clamp(20px,3vh,32px)}
+  .hero .tagline{font-size:clamp(12px,.8vw,15px)}
+  .hero .h1{font-size:clamp(44px,min(4.3vw,9.5vh),88px);max-width:none}
+  .hero .sub{font-size:clamp(18px,min(1.45vw,2.9vh),26px);max-width:42ch}
+  .hero-form{padding:clamp(28px,min(2.6vw,5vh),52px)}
+  .hero-form h2{font-size:clamp(23px,min(1.8vw,3.6vh),34px)}
+  .hero-form form{gap:clamp(12px,2vh,20px);margin-top:clamp(14px,2.4vh,24px)!important}
+  .hero-form .row2{gap:clamp(12px,1.4vw,20px)}
+  .hero-form .field{font-size:clamp(14px,.9vw,16px);gap:8px}
+  .hero-form .field input,.hero-form .field select{min-height:clamp(48px,6.4vh,62px);font-size:clamp(16px,1vw,18px)}
+  .hero-form .btn{min-height:clamp(52px,7vh,66px);font-size:clamp(16px,1.1vw,19px)}
+}
 .form-card h2{font-size:23px;font-weight:800;letter-spacing:-.01em}
 .form-card .btn{width:100%}
 @media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:24px}}
